@@ -1,0 +1,794 @@
+body{
+    margin: 0;
+}
+
+.flex {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .header {
+    display: grid;
+    height: 200px;
+    background-color: black;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+  
+  .logo {
+    grid-column: 3;
+    grid-row: 1;
+    margin-top: 45px;
+    justify-self: end;
+  }
+  
+  .text_header {
+    font-size: 14pt;
+    color: gold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    grid-column: 3;
+    justify-self: end;
+    grid-row: 1;
+    align-self: center;
+    margin-top: 115px;
+  }
+  
+  .clones {
+    align-self: end;
+    grid-column: 1;
+    justify-self: center;
+  }
+  .grogu{
+    grid-column: 2;
+    justify-self: center;
+    align-self: center;
+  }
+  .disney{
+    align-self: center;
+    grid-column: 4;
+    margin-left: 30px;
+  }
+  .r2d2 {
+    transform: scaleX(-1);
+    grid-column: 5;
+    justify-self: center;
+  }
+
+
+  @import url('https://fonts.googleapis.com/css2?family=Alkatra&family=Russo+One&display=swap');
+
+
+  .navigation {
+    background-color:yellow;
+    width: 100%;
+    height: 50px;
+    font-size: 14pt;
+    font-family: 'Russo One', sans-serif;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(75px, 1fr));
+    justify-items: center;
+    align-items: center;
+    border-bottom: 1px solid black;
+  }
+  
+  .nav1 {
+    grid-column: 1;
+  }
+  .nav2 {
+    grid-column: 2;
+  }
+  .nav3 {
+    grid-column: 3;
+  }
+  .nav4 {
+    grid-column: 4;
+  }
+  .nav5 {
+    grid-column: 5;
+  }
+  
+  .navigation a {
+    font-style: bold;
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .navigation a:hover {
+    transform: scale(1.5);
+  }
+
+  @font-face {
+    font-family: "name";
+    src: url(../img/1350-font.otf);
+  }
+  .middle {
+    flex-direction: column;
+    display: flex;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    background-image: url('../img/back_lightsabers.jpg');
+    background-repeat: repeat-y;
+    background-attachment: fixed;
+  }
+  .name{
+    text-align: center;
+    font-size: 24pt;
+    font-weight: bolder;
+    font-family: name;
+    color: aliceblue;
+  }
+
+  .crystalik{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+  }
+  .text_blue{
+    max-width: 650px;
+    color:aqua;
+    font-family: name;
+    font-size: 14pt;
+    text-align: justify;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  .text_green{
+    max-width: 650px;
+    color:#32ff00;
+    font-family: name;
+    font-size: 14pt;
+    text-align: justify;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+
+  .text_purple{
+    max-width: 650px;
+    color:rgb(190, 120, 255);
+    font-family: name;
+    font-size: 14pt;
+    text-align: justify;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+
+  .text_yellow{
+    max-width: 650px;
+    color:yellow;
+    font-family: name;
+    font-size: 14pt;
+    text-align: justify;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  .text_red{
+    max-width: 650px;
+    color:red;
+    font-family: name;
+    font-size: 14pt;
+    text-align: justify;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  .image img{
+    max-height: 350px;
+  }
+  .lightsaber1 img{
+    max-height: 350px;
+  }
+
+  .bottom {
+    display: grid;
+    height: 150px;
+    background-color: black;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    justify-items: center;
+    align-items: center;
+  }
+
+  .instagram{
+    grid-column: 2;
+    grid-row: span 2;
+  }
+
+  .twitter{
+    grid-column: 1;
+    grid-row: span 2;
+  }
+  
+  .maytheforcebewithyou{
+    grid-column: 3;
+    grid-row: 2;
+  }
+  .lucasfilm{
+    margin-top: 15px;
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .youtube{
+    grid-column: 4;
+    grid-row: span 2;
+  }
+  .facebook{
+    grid-column: 5;
+    grid-row: span 2;
+  }
+
+
+
+
+  #video-player {
+    display: none;
+  }
+
+
+  #myBtn {
+    display: none; 
+    position: fixed; 
+    bottom: 50px;
+    right: 30px;
+    z-index: 99;
+    border: none;
+    outline: none;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+    border-radius: 50%;
+    height:50px;
+    width: 50px;
+  }
+
+  #myBtn:hover {
+    background-color: #555;
+  }
+
+
+#name{
+  text-align: center;
+  font-size: 24pt;
+  font-weight: bolder;
+  font-family: name;
+  color: aliceblue;
+}
+
+
+.soldier {
+    position: absolute;
+    right: -10vw;
+    width: 96px;
+    height: 240px;
+  }
+  
+  .soldier:nth-child(1) {
+    -o-animation: go 10s linear infinite;
+    -moz-animation: go 10s linear infinite;
+    -ms-animation: go 10s linear infinite;
+    -webkit-animation: go 10s linear infinite;
+    animation: go 10s linear infinite;
+  }
+  
+  .soldier:nth-child(2) {
+    -o-animation: go 10s 1s linear infinite;
+    -moz-animation: go 10s 1s linear infinite;
+    -ms-animation: go 10s 1s linear infinite;
+    -webkit-animation: go 10s 1s linear infinite;
+    animation: go 10s 1s linear infinite;
+  }
+  
+  .soldier:nth-child(3) {
+    -o-animation: go 10s 2s linear infinite;
+    -moz-animation: go 10s 2s linear infinite;
+    -ms-animation: go 10s 2s linear infinite;
+    -webkit-animation: go 10s 2s linear infinite;
+    animation: go 10s 2s linear infinite;
+  }
+  
+  .soldier:nth-child(4) {
+    -o-animation: go 10s 3s linear infinite;
+    -moz-animation: go 10s 3s linear infinite;
+    -ms-animation: go 10s 3s linear infinite;
+    -webkit-animation: go 10s 3s linear infinite;
+    animation: go 10s 3s linear infinite;
+  }
+  
+  @media (max-width: 480px) {
+    .soldier {
+      display: none;
+    }
+  
+    .soldier:nth-child(1) {
+      display: block;
+    }
+  }
+  .soldier:before {
+    content: "";
+    width: 12px;
+    height: 8px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    -o-animation: anim 1s ease infinite;
+    -moz-animation: anim 1s ease infinite;
+    -ms-animation: anim 1s ease infinite;
+    -webkit-animation: anim 1s ease infinite;
+    animation: anim 1s ease infinite;
+    box-shadow: 0 0 0px transparent, 24px 0 0px #eefff8, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 16px 8px 0px #eefff8, 24px 8px 0px #c0cacd, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 16px 16px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #27193d, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 16px 24px 0px #eefff8, 24px 24px 0px #c0cacd, 32px 24px 0px #c0cacd, 40px 24px 0px #eefff8, 48px 24px 0px #eefff8, 56px 24px 0px #27193d, 64px 24px 0px #27193d, 72px 24px 0px #888899, 8px 32px 0px #c0cacd, 16px 32px 0px #eefff8, 24px 32px 0px #c0cacd, 32px 32px 0px #888899, 40px 32px 0px #eefff8, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #c0cacd, 8px 40px 0px #eefff8, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #888899, 72px 40px 0px #27193d, 8px 48px 0px #eefff8, 16px 48px 0px #c0cacd, 24px 48px 0px #c0cacd, 32px 48px 0px #c0cacd, 40px 48px 0px #c0cacd, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #888899, 16px 56px 0px #eefff8, 24px 56px 0px #c0cacd, 32px 56px 0px #6b657e, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #eefff8, 72px 56px 0px #eefff8, 24px 64px 0px #6b657e, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #27193d, 48px 72px 0px #eefff8, 56px 72px 0px #eefff8, 64px 72px 0px #eefff8, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #eefff8, 72px 80px 0px #c0cacd, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #c0cacd, 72px 88px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #888899, 72px 96px 0px #888899, 80px 96px 0px #eefff8, 88px 96px 0px #eefff8, 32px 104px 0px #c0cacd, 40px 104px 0px #eefff8, 48px 104px 0px #eefff8, 56px 104px 0px #888899, 64px 104px 0px #eefff8, 72px 104px 0px #eefff8, 80px 104px 0px #eefff8, 88px 104px 0px #eefff8, 32px 112px 0px #888899, 40px 112px 0px #c0cacd, 48px 112px 0px #27193d, 56px 112px 0px #eefff8, 64px 112px 0px #eefff8, 72px 112px 0px #27193d, 32px 120px 0px #888899, 40px 120px 0px #27193d, 48px 120px 0px #c0cacd, 56px 120px 0px #eefff8, 64px 120px 0px #27193d, 72px 120px 0px #888899, 40px 128px 0px #888899, 48px 128px 0px #27193d, 56px 128px 0px #27193d, 64px 128px 0px #27193d, 72px 128px 0px #888899, 32px 136px 0px #888899, 40px 136px 0px #eefff8, 48px 136px 0px #eefff8, 56px 136px 0px #eefff8, 64px 136px 0px #c0cacd, 72px 136px 0px #c0cacd, 32px 144px 0px #c0cacd, 40px 144px 0px #eefff8, 48px 144px 0px #eefff8, 56px 144px 0px #c0cacd, 64px 144px 0px #c0cacd, 72px 144px 0px #c0cacd, 80px 144px 0px #eefff8, 32px 152px 0px #eefff8, 40px 152px 0px #eefff8, 48px 152px 0px #eefff8, 64px 152px 0px #888899, 72px 152px 0px #c0cacd, 80px 152px 0px #eefff8, 32px 160px 0px #eefff8, 40px 160px 0px #eefff8, 48px 160px 0px #eefff8, 64px 160px 0px #888899, 72px 160px 0px #c0cacd, 80px 160px 0px #eefff8, 32px 168px 0px #eefff8, 40px 168px 0px #eefff8, 48px 168px 0px #eefff8, 64px 168px 0px #888899, 72px 168px 0px #c0cacd, 80px 168px 0px #eefff8, 32px 176px 0px #27193d, 40px 176px 0px #27193d, 48px 176px 0px #27193d, 64px 176px 0px #888899, 72px 176px 0px #27193d, 80px 176px 0px #27193d, 32px 184px 0px #eefff8, 40px 184px 0px #eefff8, 48px 184px 0px #27193d, 64px 184px 0px #27193d, 72px 184px 0px #27193d, 80px 184px 0px #27193d, 32px 192px 0px #eefff8, 40px 192px 0px #c0cacd, 48px 192px 0px #c0cacd, 64px 192px 0px #888899, 72px 192px 0px #c0cacd, 24px 200px 0px #eefff8, 32px 200px 0px #c0cacd, 40px 200px 0px #c0cacd, 64px 200px 0px #888899, 72px 200px 0px #c0cacd, 16px 208px 0px #eefff8, 24px 208px 0px #c0cacd, 32px 208px 0px #c0cacd, 64px 208px 0px #888899, 72px 208px 0px #c0cacd, 8px 216px 0px #888899, 16px 216px 0px #eefff8, 24px 216px 0px #c0cacd, 64px 216px 0px #888899, 72px 216px 0px #eefff8, 16px 224px 0px #888899, 24px 224px 0px #eefff8, 64px 224px 0px #888899, 72px 224px 0px #c0cacd, 80px 224px 0px #eefff8, 8px 232px 0px #888899, 16px 232px 0px #888899, 24px 232px 0px #27193d, 32px 232px 0px #eefff8, 40px 232px 0px #888899, 48px 232px 0px #888899, 64px 232px 0px #27193d, 72px 232px 0px #27193d, 80px 232px 0px #888899, 88px 232px 0px #eefff8, 96px 232px 0px #888899;
+  }
+  
+  @-o-keyframes anim {
+    0% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #c0cacd, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #27193d, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #27193d, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #eefff8, 32px 48px 0px #eefff8, 40px 48px 0px #eefff8, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #888899, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #eefff8, 48px 72px 0px #888899, 56px 72px 0px #c0cacd, 64px 72px 0px #eefff8, 72px 72px 0px #c0cacd, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #c0cacd, 72px 80px 0px #eefff8, 24px 88px 0px #eefff8, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #888899, 72px 88px 0px #c0cacd, 24px 96px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #eefff8, 40px 104px 0px #27193d, 48px 104px 0px #888899, 56px 104px 0px #c0cacd, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 24px 112px 0px #27193d, 32px 112px 0px #27193d, 40px 112px 0px #27193d, 48px 112px 0px #888899, 56px 112px 0px #c0cacd, 64px 112px 0px #eefff8, 72px 112px 0px #eefff8, 32px 120px 0px #eefff8, 40px 120px 0px #c0cacd, 48px 120px 0px #888899, 56px 120px 0px #c0cacd, 64px 120px 0px #c0cacd, 72px 120px 0px #c0cacd, 80px 120px 0px #c0cacd, 32px 128px 0px #eefff8, 40px 128px 0px #eefff8, 48px 128px 0px #c0cacd, 56px 128px 0px #888899, 64px 128px 0px #888899, 72px 128px 0px #888899, 80px 128px 0px #888899, 88px 128px 0px #c0cacd, 32px 136px 0px #27193d, 40px 136px 0px #eefff8, 48px 136px 0px #c0cacd, 56px 136px 0px #888899, 64px 136px 0px #eefff8, 72px 136px 0px #888899, 80px 136px 0px #888899, 88px 136px 0px #888899, 32px 144px 0px #27193d, 40px 144px 0px #eefff8, 48px 144px 0px #c0cacd, 56px 144px 0px #888899, 64px 144px 0px #eefff8, 72px 144px 0px #888899, 40px 152px 0px #27193d, 48px 152px 0px #27193d, 56px 152px 0px #eefff8, 64px 152px 0px #eefff8, 72px 152px 0px #888899, 40px 160px 0px #888899, 48px 160px 0px #c0cacd, 56px 160px 0px #eefff8, 64px 160px 0px #eefff8, 72px 160px 0px #888899, 40px 168px 0px #888899, 48px 168px 0px #c0cacd, 56px 168px 0px #eefff8, 64px 168px 0px #eefff8, 72px 168px 0px #888899, 40px 176px 0px #27193d, 48px 176px 0px #c0cacd, 56px 176px 0px #eefff8, 64px 176px 0px #27193d, 72px 176px 0px #27193d, 40px 184px 0px #27193d, 48px 184px 0px #c0cacd, 56px 184px 0px #27193d, 64px 184px 0px #27193d, 40px 192px 0px #888899, 48px 192px 0px #27193d, 56px 192px 0px #eefff8, 64px 192px 0px #eefff8, 40px 200px 0px #888899, 48px 200px 0px #27193d, 56px 200px 0px #c0cacd, 64px 200px 0px #eefff8, 32px 208px 0px #888899, 40px 208px 0px #888899, 48px 208px 0px #888899, 56px 208px 0px #c0cacd, 64px 208px 0px #eefff8, 24px 216px 0px #27193d, 32px 216px 0px #888899, 40px 216px 0px #c0cacd, 48px 216px 0px #a0a4af, 56px 216px 0px #888899, 64px 216px 0px #eefff8, 24px 224px 0px #27193d, 32px 224px 0px #888899, 40px 224px 0px #888899, 48px 224px 0px #a0a4af, 56px 224px 0px #888899, 64px 224px 0px #c0cacd, 72px 224px 0px #eefff8, 24px 232px 0px #888899, 32px 232px 0px #27193d, 40px 232px 0px #27193d, 48px 232px 0px #c0cacd, 56px 232px 0px #27193d, 64px 232px 0px #c0cacd, 72px 232px 0px #eefff8, 80px 232px 0px #eefff8, 88px 232px 0px #888899, 96px 232px 0px #888899;
+    }
+    33% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #c0cacd, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #eefff8, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #27193d, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #888899, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #888899, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #c0cacd, 32px 48px 0px #c0cacd, 40px 48px 0px #c0cacd, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #6b657e, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #6b657e, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #27193d, 24px 72px 0px #eefff8, 32px 72px 0px #eefff8, 40px 72px 0px #27193d, 48px 72px 0px #eefff8, 56px 72px 0px #eefff8, 64px 72px 0px #eefff8, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #27193d, 56px 80px 0px #c0cacd, 64px 80px 0px #eefff8, 72px 80px 0px #eefff8, 24px 88px 0px #c0cacd, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #eefff8, 72px 88px 0px #eefff8, 24px 96px 0px #c0cacd, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #c0cacd, 40px 104px 0px #eefff8, 48px 104px 0px #888899, 56px 104px 0px #888899, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 32px 112px 0px #888899, 40px 112px 0px #27193d, 48px 112px 0px #eefff8, 56px 112px 0px #eefff8, 64px 112px 0px #888899, 72px 112px 0px #888899, 32px 120px 0px #27193d, 40px 120px 0px #27193d, 48px 120px 0px #c0cacd, 56px 120px 0px #eefff8, 64px 120px 0px #eefff8, 72px 120px 0px #eefff8, 80px 120px 0px #eefff8, 40px 128px 0px #27193d, 48px 128px 0px #27193d, 56px 128px 0px #27193d, 64px 128px 0px #c0cacd, 72px 128px 0px #c0cacd, 80px 128px 0px #eefff8, 32px 136px 0px #c0cacd, 40px 136px 0px #eefff8, 48px 136px 0px #eefff8, 56px 136px 0px #27193d, 64px 136px 0px #27193d, 72px 136px 0px #eefff8, 32px 144px 0px #eefff8, 40px 144px 0px #eefff8, 48px 144px 0px #eefff8, 56px 144px 0px #c0cacd, 64px 144px 0px #888899, 72px 144px 0px #888899, 80px 144px 0px #eefff8, 32px 152px 0px #eefff8, 40px 152px 0px #eefff8, 48px 152px 0px #eefff8, 56px 152px 0px #c0cacd, 64px 152px 0px #888899, 72px 152px 0px #888899, 80px 152px 0px #eefff8, 32px 160px 0px #c0cacd, 40px 160px 0px #eefff8, 48px 160px 0px #c0cacd, 56px 160px 0px #c0cacd, 64px 160px 0px #27193d, 72px 160px 0px #888899, 80px 160px 0px #888899, 88px 160px 0px #eefff8, 32px 168px 0px #c0cacd, 40px 168px 0px #eefff8, 48px 168px 0px #c0cacd, 72px 168px 0px #27193d, 80px 168px 0px #888899, 88px 168px 0px #27193d, 96px 168px 0px #27193d, 40px 176px 0px #888899, 48px 176px 0px #27193d, 80px 176px 0px #27193d, 88px 176px 0px #27193d, 96px 176px 0px #27193d, 32px 184px 0px #888899, 40px 184px 0px #27193d, 48px 184px 0px #27193d, 80px 184px 0px #888899, 88px 184px 0px #888899, 96px 184px 0px #c0cacd, 32px 192px 0px #eefff8, 40px 192px 0px #c0cacd, 48px 192px 0px #c0cacd, 72px 192px 0px #888899, 80px 192px 0px #888899, 88px 192px 0px #c0cacd, 32px 200px 0px #eefff8, 40px 200px 0px #c0cacd, 64px 200px 0px #888899, 72px 200px 0px #888899, 80px 200px 0px #c0cacd, 32px 208px 0px #eefff8, 40px 208px 0px #c0cacd, 64px 208px 0px #888899, 72px 208px 0px #c0cacd, 80px 208px 0px #888899, 32px 216px 0px #eefff8, 40px 216px 0px #c0cacd, 64px 216px 0px #888899, 72px 216px 0px #888899, 80px 216px 0px #c0cacd, 32px 224px 0px #eefff8, 40px 224px 0px #eefff8, 48px 224px 0px #eefff8, 72px 224px 0px #888899, 80px 224px 0px #888899, 88px 224px 0px #c0cacd, 32px 232px 0px #c0cacd, 40px 232px 0px #c0cacd, 48px 232px 0px #c0cacd, 56px 232px 0px #eefff8, 64px 232px 0px #888899, 72px 232px 0px #888899, 80px 232px 0px #27193d, 88px 232px 0px #27193d, 96px 232px 0px #888899, 104px 232px 0px #888899;
+    }
+    66% {
+      box-shadow: 0 0 0px transparent, 24px 0 0px #eefff8, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 16px 8px 0px #eefff8, 24px 8px 0px #c0cacd, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 16px 16px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #27193d, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 16px 24px 0px #eefff8, 24px 24px 0px #c0cacd, 32px 24px 0px #c0cacd, 40px 24px 0px #eefff8, 48px 24px 0px #eefff8, 56px 24px 0px #27193d, 64px 24px 0px #27193d, 72px 24px 0px #888899, 8px 32px 0px #c0cacd, 16px 32px 0px #eefff8, 24px 32px 0px #c0cacd, 32px 32px 0px #888899, 40px 32px 0px #eefff8, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #c0cacd, 8px 40px 0px #eefff8, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #888899, 72px 40px 0px #27193d, 8px 48px 0px #eefff8, 16px 48px 0px #c0cacd, 24px 48px 0px #c0cacd, 32px 48px 0px #c0cacd, 40px 48px 0px #c0cacd, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #888899, 16px 56px 0px #eefff8, 24px 56px 0px #c0cacd, 32px 56px 0px #6b657e, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #eefff8, 72px 56px 0px #eefff8, 24px 64px 0px #6b657e, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #27193d, 48px 72px 0px #eefff8, 56px 72px 0px #eefff8, 64px 72px 0px #eefff8, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #eefff8, 72px 80px 0px #c0cacd, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #c0cacd, 72px 88px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #888899, 72px 96px 0px #888899, 80px 96px 0px #eefff8, 88px 96px 0px #eefff8, 32px 104px 0px #c0cacd, 40px 104px 0px #eefff8, 48px 104px 0px #eefff8, 56px 104px 0px #888899, 64px 104px 0px #eefff8, 72px 104px 0px #eefff8, 80px 104px 0px #eefff8, 88px 104px 0px #eefff8, 32px 112px 0px #888899, 40px 112px 0px #c0cacd, 48px 112px 0px #27193d, 56px 112px 0px #eefff8, 64px 112px 0px #eefff8, 72px 112px 0px #27193d, 32px 120px 0px #888899, 40px 120px 0px #27193d, 48px 120px 0px #c0cacd, 56px 120px 0px #eefff8, 64px 120px 0px #27193d, 72px 120px 0px #888899, 40px 128px 0px #888899, 48px 128px 0px #27193d, 56px 128px 0px #27193d, 64px 128px 0px #27193d, 72px 128px 0px #888899, 32px 136px 0px #888899, 40px 136px 0px #eefff8, 48px 136px 0px #eefff8, 56px 136px 0px #eefff8, 64px 136px 0px #c0cacd, 72px 136px 0px #c0cacd, 32px 144px 0px #c0cacd, 40px 144px 0px #eefff8, 48px 144px 0px #eefff8, 56px 144px 0px #c0cacd, 64px 144px 0px #c0cacd, 72px 144px 0px #c0cacd, 80px 144px 0px #eefff8, 32px 152px 0px #eefff8, 40px 152px 0px #eefff8, 48px 152px 0px #eefff8, 64px 152px 0px #888899, 72px 152px 0px #c0cacd, 80px 152px 0px #eefff8, 32px 160px 0px #eefff8, 40px 160px 0px #eefff8, 48px 160px 0px #eefff8, 64px 160px 0px #888899, 72px 160px 0px #c0cacd, 80px 160px 0px #eefff8, 32px 168px 0px #eefff8, 40px 168px 0px #eefff8, 48px 168px 0px #eefff8, 64px 168px 0px #888899, 72px 168px 0px #c0cacd, 80px 168px 0px #eefff8, 32px 176px 0px #27193d, 40px 176px 0px #27193d, 48px 176px 0px #27193d, 64px 176px 0px #888899, 72px 176px 0px #27193d, 80px 176px 0px #27193d, 32px 184px 0px #eefff8, 40px 184px 0px #eefff8, 48px 184px 0px #27193d, 64px 184px 0px #27193d, 72px 184px 0px #27193d, 80px 184px 0px #27193d, 32px 192px 0px #eefff8, 40px 192px 0px #c0cacd, 48px 192px 0px #c0cacd, 64px 192px 0px #888899, 72px 192px 0px #c0cacd, 24px 200px 0px #eefff8, 32px 200px 0px #c0cacd, 40px 200px 0px #c0cacd, 64px 200px 0px #888899, 72px 200px 0px #c0cacd, 16px 208px 0px #eefff8, 24px 208px 0px #c0cacd, 32px 208px 0px #c0cacd, 64px 208px 0px #888899, 72px 208px 0px #c0cacd, 8px 216px 0px #888899, 16px 216px 0px #eefff8, 24px 216px 0px #c0cacd, 64px 216px 0px #888899, 72px 216px 0px #eefff8, 16px 224px 0px #888899, 24px 224px 0px #eefff8, 64px 224px 0px #888899, 72px 224px 0px #c0cacd, 80px 224px 0px #eefff8, 8px 232px 0px #888899, 16px 232px 0px #888899, 24px 232px 0px #27193d, 32px 232px 0px #eefff8, 40px 232px 0px #888899, 48px 232px 0px #888899, 64px 232px 0px #27193d, 72px 232px 0px #27193d, 80px 232px 0px #888899, 88px 232px 0px #eefff8, 96px 232px 0px #888899;
+    }
+    100% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #c0cacd, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #27193d, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #27193d, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #eefff8, 32px 48px 0px #eefff8, 40px 48px 0px #eefff8, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #888899, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #eefff8, 48px 72px 0px #888899, 56px 72px 0px #c0cacd, 64px 72px 0px #eefff8, 72px 72px 0px #c0cacd, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #c0cacd, 72px 80px 0px #eefff8, 24px 88px 0px #eefff8, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #888899, 72px 88px 0px #c0cacd, 24px 96px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #eefff8, 40px 104px 0px #27193d, 48px 104px 0px #888899, 56px 104px 0px #c0cacd, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 24px 112px 0px #27193d, 32px 112px 0px #27193d, 40px 112px 0px #27193d, 48px 112px 0px #888899, 56px 112px 0px #c0cacd, 64px 112px 0px #eefff8, 72px 112px 0px #eefff8, 32px 120px 0px #eefff8, 40px 120px 0px #c0cacd, 48px 120px 0px #888899, 56px 120px 0px #c0cacd, 64px 120px 0px #c0cacd, 72px 120px 0px #c0cacd, 80px 120px 0px #c0cacd, 32px 128px 0px #eefff8, 40px 128px 0px #eefff8, 48px 128px 0px #c0cacd, 56px 128px 0px #888899, 64px 128px 0px #888899, 72px 128px 0px #888899, 80px 128px 0px #888899, 88px 128px 0px #c0cacd, 32px 136px 0px #27193d, 40px 136px 0px #eefff8, 48px 136px 0px #c0cacd, 56px 136px 0px #888899, 64px 136px 0px #eefff8, 72px 136px 0px #888899, 80px 136px 0px #888899, 88px 136px 0px #888899, 32px 144px 0px #27193d, 40px 144px 0px #eefff8, 48px 144px 0px #c0cacd, 56px 144px 0px #888899, 64px 144px 0px #eefff8, 72px 144px 0px #888899, 40px 152px 0px #27193d, 48px 152px 0px #27193d, 56px 152px 0px #eefff8, 64px 152px 0px #eefff8, 72px 152px 0px #888899, 40px 160px 0px #888899, 48px 160px 0px #c0cacd, 56px 160px 0px #eefff8, 64px 160px 0px #eefff8, 72px 160px 0px #888899, 40px 168px 0px #888899, 48px 168px 0px #c0cacd, 56px 168px 0px #eefff8, 64px 168px 0px #eefff8, 72px 168px 0px #888899, 40px 176px 0px #27193d, 48px 176px 0px #c0cacd, 56px 176px 0px #eefff8, 64px 176px 0px #27193d, 72px 176px 0px #27193d, 40px 184px 0px #27193d, 48px 184px 0px #c0cacd, 56px 184px 0px #27193d, 64px 184px 0px #27193d, 40px 192px 0px #888899, 48px 192px 0px #27193d, 56px 192px 0px #eefff8, 64px 192px 0px #eefff8, 40px 200px 0px #888899, 48px 200px 0px #27193d, 56px 200px 0px #c0cacd, 64px 200px 0px #eefff8, 32px 208px 0px #888899, 40px 208px 0px #888899, 48px 208px 0px #888899, 56px 208px 0px #c0cacd, 64px 208px 0px #eefff8, 24px 216px 0px #27193d, 32px 216px 0px #888899, 40px 216px 0px #c0cacd, 48px 216px 0px #a0a4af, 56px 216px 0px #888899, 64px 216px 0px #eefff8, 24px 224px 0px #27193d, 32px 224px 0px #888899, 40px 224px 0px #888899, 48px 224px 0px #a0a4af, 56px 224px 0px #888899, 64px 224px 0px #c0cacd, 72px 224px 0px #eefff8, 24px 232px 0px #888899, 32px 232px 0px #27193d, 40px 232px 0px #27193d, 48px 232px 0px #c0cacd, 56px 232px 0px #27193d, 64px 232px 0px #c0cacd, 72px 232px 0px #eefff8, 80px 232px 0px #eefff8, 88px 232px 0px #888899, 96px 232px 0px #888899;
+    }
+  }
+  @-moz-keyframes anim {
+    0% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #c0cacd, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #27193d, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #27193d, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #eefff8, 32px 48px 0px #eefff8, 40px 48px 0px #eefff8, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #888899, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #eefff8, 48px 72px 0px #888899, 56px 72px 0px #c0cacd, 64px 72px 0px #eefff8, 72px 72px 0px #c0cacd, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #c0cacd, 72px 80px 0px #eefff8, 24px 88px 0px #eefff8, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #888899, 72px 88px 0px #c0cacd, 24px 96px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #eefff8, 40px 104px 0px #27193d, 48px 104px 0px #888899, 56px 104px 0px #c0cacd, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 24px 112px 0px #27193d, 32px 112px 0px #27193d, 40px 112px 0px #27193d, 48px 112px 0px #888899, 56px 112px 0px #c0cacd, 64px 112px 0px #eefff8, 72px 112px 0px #eefff8, 32px 120px 0px #eefff8, 40px 120px 0px #c0cacd, 48px 120px 0px #888899, 56px 120px 0px #c0cacd, 64px 120px 0px #c0cacd, 72px 120px 0px #c0cacd, 80px 120px 0px #c0cacd, 32px 128px 0px #eefff8, 40px 128px 0px #eefff8, 48px 128px 0px #c0cacd, 56px 128px 0px #888899, 64px 128px 0px #888899, 72px 128px 0px #888899, 80px 128px 0px #888899, 88px 128px 0px #c0cacd, 32px 136px 0px #27193d, 40px 136px 0px #eefff8, 48px 136px 0px #c0cacd, 56px 136px 0px #888899, 64px 136px 0px #eefff8, 72px 136px 0px #888899, 80px 136px 0px #888899, 88px 136px 0px #888899, 32px 144px 0px #27193d, 40px 144px 0px #eefff8, 48px 144px 0px #c0cacd, 56px 144px 0px #888899, 64px 144px 0px #eefff8, 72px 144px 0px #888899, 40px 152px 0px #27193d, 48px 152px 0px #27193d, 56px 152px 0px #eefff8, 64px 152px 0px #eefff8, 72px 152px 0px #888899, 40px 160px 0px #888899, 48px 160px 0px #c0cacd, 56px 160px 0px #eefff8, 64px 160px 0px #eefff8, 72px 160px 0px #888899, 40px 168px 0px #888899, 48px 168px 0px #c0cacd, 56px 168px 0px #eefff8, 64px 168px 0px #eefff8, 72px 168px 0px #888899, 40px 176px 0px #27193d, 48px 176px 0px #c0cacd, 56px 176px 0px #eefff8, 64px 176px 0px #27193d, 72px 176px 0px #27193d, 40px 184px 0px #27193d, 48px 184px 0px #c0cacd, 56px 184px 0px #27193d, 64px 184px 0px #27193d, 40px 192px 0px #888899, 48px 192px 0px #27193d, 56px 192px 0px #eefff8, 64px 192px 0px #eefff8, 40px 200px 0px #888899, 48px 200px 0px #27193d, 56px 200px 0px #c0cacd, 64px 200px 0px #eefff8, 32px 208px 0px #888899, 40px 208px 0px #888899, 48px 208px 0px #888899, 56px 208px 0px #c0cacd, 64px 208px 0px #eefff8, 24px 216px 0px #27193d, 32px 216px 0px #888899, 40px 216px 0px #c0cacd, 48px 216px 0px #a0a4af, 56px 216px 0px #888899, 64px 216px 0px #eefff8, 24px 224px 0px #27193d, 32px 224px 0px #888899, 40px 224px 0px #888899, 48px 224px 0px #a0a4af, 56px 224px 0px #888899, 64px 224px 0px #c0cacd, 72px 224px 0px #eefff8, 24px 232px 0px #888899, 32px 232px 0px #27193d, 40px 232px 0px #27193d, 48px 232px 0px #c0cacd, 56px 232px 0px #27193d, 64px 232px 0px #c0cacd, 72px 232px 0px #eefff8, 80px 232px 0px #eefff8, 88px 232px 0px #888899, 96px 232px 0px #888899;
+    }
+    33% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #c0cacd, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #eefff8, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #27193d, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #888899, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #888899, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #c0cacd, 32px 48px 0px #c0cacd, 40px 48px 0px #c0cacd, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #6b657e, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #6b657e, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #27193d, 24px 72px 0px #eefff8, 32px 72px 0px #eefff8, 40px 72px 0px #27193d, 48px 72px 0px #eefff8, 56px 72px 0px #eefff8, 64px 72px 0px #eefff8, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #27193d, 56px 80px 0px #c0cacd, 64px 80px 0px #eefff8, 72px 80px 0px #eefff8, 24px 88px 0px #c0cacd, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #eefff8, 72px 88px 0px #eefff8, 24px 96px 0px #c0cacd, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #c0cacd, 40px 104px 0px #eefff8, 48px 104px 0px #888899, 56px 104px 0px #888899, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 32px 112px 0px #888899, 40px 112px 0px #27193d, 48px 112px 0px #eefff8, 56px 112px 0px #eefff8, 64px 112px 0px #888899, 72px 112px 0px #888899, 32px 120px 0px #27193d, 40px 120px 0px #27193d, 48px 120px 0px #c0cacd, 56px 120px 0px #eefff8, 64px 120px 0px #eefff8, 72px 120px 0px #eefff8, 80px 120px 0px #eefff8, 40px 128px 0px #27193d, 48px 128px 0px #27193d, 56px 128px 0px #27193d, 64px 128px 0px #c0cacd, 72px 128px 0px #c0cacd, 80px 128px 0px #eefff8, 32px 136px 0px #c0cacd, 40px 136px 0px #eefff8, 48px 136px 0px #eefff8, 56px 136px 0px #27193d, 64px 136px 0px #27193d, 72px 136px 0px #eefff8, 32px 144px 0px #eefff8, 40px 144px 0px #eefff8, 48px 144px 0px #eefff8, 56px 144px 0px #c0cacd, 64px 144px 0px #888899, 72px 144px 0px #888899, 80px 144px 0px #eefff8, 32px 152px 0px #eefff8, 40px 152px 0px #eefff8, 48px 152px 0px #eefff8, 56px 152px 0px #c0cacd, 64px 152px 0px #888899, 72px 152px 0px #888899, 80px 152px 0px #eefff8, 32px 160px 0px #c0cacd, 40px 160px 0px #eefff8, 48px 160px 0px #c0cacd, 56px 160px 0px #c0cacd, 64px 160px 0px #27193d, 72px 160px 0px #888899, 80px 160px 0px #888899, 88px 160px 0px #eefff8, 32px 168px 0px #c0cacd, 40px 168px 0px #eefff8, 48px 168px 0px #c0cacd, 72px 168px 0px #27193d, 80px 168px 0px #888899, 88px 168px 0px #27193d, 96px 168px 0px #27193d, 40px 176px 0px #888899, 48px 176px 0px #27193d, 80px 176px 0px #27193d, 88px 176px 0px #27193d, 96px 176px 0px #27193d, 32px 184px 0px #888899, 40px 184px 0px #27193d, 48px 184px 0px #27193d, 80px 184px 0px #888899, 88px 184px 0px #888899, 96px 184px 0px #c0cacd, 32px 192px 0px #eefff8, 40px 192px 0px #c0cacd, 48px 192px 0px #c0cacd, 72px 192px 0px #888899, 80px 192px 0px #888899, 88px 192px 0px #c0cacd, 32px 200px 0px #eefff8, 40px 200px 0px #c0cacd, 64px 200px 0px #888899, 72px 200px 0px #888899, 80px 200px 0px #c0cacd, 32px 208px 0px #eefff8, 40px 208px 0px #c0cacd, 64px 208px 0px #888899, 72px 208px 0px #c0cacd, 80px 208px 0px #888899, 32px 216px 0px #eefff8, 40px 216px 0px #c0cacd, 64px 216px 0px #888899, 72px 216px 0px #888899, 80px 216px 0px #c0cacd, 32px 224px 0px #eefff8, 40px 224px 0px #eefff8, 48px 224px 0px #eefff8, 72px 224px 0px #888899, 80px 224px 0px #888899, 88px 224px 0px #c0cacd, 32px 232px 0px #c0cacd, 40px 232px 0px #c0cacd, 48px 232px 0px #c0cacd, 56px 232px 0px #eefff8, 64px 232px 0px #888899, 72px 232px 0px #888899, 80px 232px 0px #27193d, 88px 232px 0px #27193d, 96px 232px 0px #888899, 104px 232px 0px #888899;
+    }
+    66% {
+      box-shadow: 0 0 0px transparent, 24px 0 0px #eefff8, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 16px 8px 0px #eefff8, 24px 8px 0px #c0cacd, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 16px 16px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #27193d, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 16px 24px 0px #eefff8, 24px 24px 0px #c0cacd, 32px 24px 0px #c0cacd, 40px 24px 0px #eefff8, 48px 24px 0px #eefff8, 56px 24px 0px #27193d, 64px 24px 0px #27193d, 72px 24px 0px #888899, 8px 32px 0px #c0cacd, 16px 32px 0px #eefff8, 24px 32px 0px #c0cacd, 32px 32px 0px #888899, 40px 32px 0px #eefff8, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #c0cacd, 8px 40px 0px #eefff8, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #888899, 72px 40px 0px #27193d, 8px 48px 0px #eefff8, 16px 48px 0px #c0cacd, 24px 48px 0px #c0cacd, 32px 48px 0px #c0cacd, 40px 48px 0px #c0cacd, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #888899, 16px 56px 0px #eefff8, 24px 56px 0px #c0cacd, 32px 56px 0px #6b657e, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #eefff8, 72px 56px 0px #eefff8, 24px 64px 0px #6b657e, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #27193d, 48px 72px 0px #eefff8, 56px 72px 0px #eefff8, 64px 72px 0px #eefff8, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #eefff8, 72px 80px 0px #c0cacd, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #c0cacd, 72px 88px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #888899, 72px 96px 0px #888899, 80px 96px 0px #eefff8, 88px 96px 0px #eefff8, 32px 104px 0px #c0cacd, 40px 104px 0px #eefff8, 48px 104px 0px #eefff8, 56px 104px 0px #888899, 64px 104px 0px #eefff8, 72px 104px 0px #eefff8, 80px 104px 0px #eefff8, 88px 104px 0px #eefff8, 32px 112px 0px #888899, 40px 112px 0px #c0cacd, 48px 112px 0px #27193d, 56px 112px 0px #eefff8, 64px 112px 0px #eefff8, 72px 112px 0px #27193d, 32px 120px 0px #888899, 40px 120px 0px #27193d, 48px 120px 0px #c0cacd, 56px 120px 0px #eefff8, 64px 120px 0px #27193d, 72px 120px 0px #888899, 40px 128px 0px #888899, 48px 128px 0px #27193d, 56px 128px 0px #27193d, 64px 128px 0px #27193d, 72px 128px 0px #888899, 32px 136px 0px #888899, 40px 136px 0px #eefff8, 48px 136px 0px #eefff8, 56px 136px 0px #eefff8, 64px 136px 0px #c0cacd, 72px 136px 0px #c0cacd, 32px 144px 0px #c0cacd, 40px 144px 0px #eefff8, 48px 144px 0px #eefff8, 56px 144px 0px #c0cacd, 64px 144px 0px #c0cacd, 72px 144px 0px #c0cacd, 80px 144px 0px #eefff8, 32px 152px 0px #eefff8, 40px 152px 0px #eefff8, 48px 152px 0px #eefff8, 64px 152px 0px #888899, 72px 152px 0px #c0cacd, 80px 152px 0px #eefff8, 32px 160px 0px #eefff8, 40px 160px 0px #eefff8, 48px 160px 0px #eefff8, 64px 160px 0px #888899, 72px 160px 0px #c0cacd, 80px 160px 0px #eefff8, 32px 168px 0px #eefff8, 40px 168px 0px #eefff8, 48px 168px 0px #eefff8, 64px 168px 0px #888899, 72px 168px 0px #c0cacd, 80px 168px 0px #eefff8, 32px 176px 0px #27193d, 40px 176px 0px #27193d, 48px 176px 0px #27193d, 64px 176px 0px #888899, 72px 176px 0px #27193d, 80px 176px 0px #27193d, 32px 184px 0px #eefff8, 40px 184px 0px #eefff8, 48px 184px 0px #27193d, 64px 184px 0px #27193d, 72px 184px 0px #27193d, 80px 184px 0px #27193d, 32px 192px 0px #eefff8, 40px 192px 0px #c0cacd, 48px 192px 0px #c0cacd, 64px 192px 0px #888899, 72px 192px 0px #c0cacd, 24px 200px 0px #eefff8, 32px 200px 0px #c0cacd, 40px 200px 0px #c0cacd, 64px 200px 0px #888899, 72px 200px 0px #c0cacd, 16px 208px 0px #eefff8, 24px 208px 0px #c0cacd, 32px 208px 0px #c0cacd, 64px 208px 0px #888899, 72px 208px 0px #c0cacd, 8px 216px 0px #888899, 16px 216px 0px #eefff8, 24px 216px 0px #c0cacd, 64px 216px 0px #888899, 72px 216px 0px #eefff8, 16px 224px 0px #888899, 24px 224px 0px #eefff8, 64px 224px 0px #888899, 72px 224px 0px #c0cacd, 80px 224px 0px #eefff8, 8px 232px 0px #888899, 16px 232px 0px #888899, 24px 232px 0px #27193d, 32px 232px 0px #eefff8, 40px 232px 0px #888899, 48px 232px 0px #888899, 64px 232px 0px #27193d, 72px 232px 0px #27193d, 80px 232px 0px #888899, 88px 232px 0px #eefff8, 96px 232px 0px #888899;
+    }
+    100% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #c0cacd, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #27193d, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #27193d, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #eefff8, 32px 48px 0px #eefff8, 40px 48px 0px #eefff8, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #888899, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #eefff8, 48px 72px 0px #888899, 56px 72px 0px #c0cacd, 64px 72px 0px #eefff8, 72px 72px 0px #c0cacd, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #c0cacd, 72px 80px 0px #eefff8, 24px 88px 0px #eefff8, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #888899, 72px 88px 0px #c0cacd, 24px 96px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #eefff8, 40px 104px 0px #27193d, 48px 104px 0px #888899, 56px 104px 0px #c0cacd, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 24px 112px 0px #27193d, 32px 112px 0px #27193d, 40px 112px 0px #27193d, 48px 112px 0px #888899, 56px 112px 0px #c0cacd, 64px 112px 0px #eefff8, 72px 112px 0px #eefff8, 32px 120px 0px #eefff8, 40px 120px 0px #c0cacd, 48px 120px 0px #888899, 56px 120px 0px #c0cacd, 64px 120px 0px #c0cacd, 72px 120px 0px #c0cacd, 80px 120px 0px #c0cacd, 32px 128px 0px #eefff8, 40px 128px 0px #eefff8, 48px 128px 0px #c0cacd, 56px 128px 0px #888899, 64px 128px 0px #888899, 72px 128px 0px #888899, 80px 128px 0px #888899, 88px 128px 0px #c0cacd, 32px 136px 0px #27193d, 40px 136px 0px #eefff8, 48px 136px 0px #c0cacd, 56px 136px 0px #888899, 64px 136px 0px #eefff8, 72px 136px 0px #888899, 80px 136px 0px #888899, 88px 136px 0px #888899, 32px 144px 0px #27193d, 40px 144px 0px #eefff8, 48px 144px 0px #c0cacd, 56px 144px 0px #888899, 64px 144px 0px #eefff8, 72px 144px 0px #888899, 40px 152px 0px #27193d, 48px 152px 0px #27193d, 56px 152px 0px #eefff8, 64px 152px 0px #eefff8, 72px 152px 0px #888899, 40px 160px 0px #888899, 48px 160px 0px #c0cacd, 56px 160px 0px #eefff8, 64px 160px 0px #eefff8, 72px 160px 0px #888899, 40px 168px 0px #888899, 48px 168px 0px #c0cacd, 56px 168px 0px #eefff8, 64px 168px 0px #eefff8, 72px 168px 0px #888899, 40px 176px 0px #27193d, 48px 176px 0px #c0cacd, 56px 176px 0px #eefff8, 64px 176px 0px #27193d, 72px 176px 0px #27193d, 40px 184px 0px #27193d, 48px 184px 0px #c0cacd, 56px 184px 0px #27193d, 64px 184px 0px #27193d, 40px 192px 0px #888899, 48px 192px 0px #27193d, 56px 192px 0px #eefff8, 64px 192px 0px #eefff8, 40px 200px 0px #888899, 48px 200px 0px #27193d, 56px 200px 0px #c0cacd, 64px 200px 0px #eefff8, 32px 208px 0px #888899, 40px 208px 0px #888899, 48px 208px 0px #888899, 56px 208px 0px #c0cacd, 64px 208px 0px #eefff8, 24px 216px 0px #27193d, 32px 216px 0px #888899, 40px 216px 0px #c0cacd, 48px 216px 0px #a0a4af, 56px 216px 0px #888899, 64px 216px 0px #eefff8, 24px 224px 0px #27193d, 32px 224px 0px #888899, 40px 224px 0px #888899, 48px 224px 0px #a0a4af, 56px 224px 0px #888899, 64px 224px 0px #c0cacd, 72px 224px 0px #eefff8, 24px 232px 0px #888899, 32px 232px 0px #27193d, 40px 232px 0px #27193d, 48px 232px 0px #c0cacd, 56px 232px 0px #27193d, 64px 232px 0px #c0cacd, 72px 232px 0px #eefff8, 80px 232px 0px #eefff8, 88px 232px 0px #888899, 96px 232px 0px #888899;
+    }
+  }
+  @-webkit-keyframes anim {
+    0% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #c0cacd, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #27193d, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #27193d, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #eefff8, 32px 48px 0px #eefff8, 40px 48px 0px #eefff8, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #888899, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #eefff8, 48px 72px 0px #888899, 56px 72px 0px #c0cacd, 64px 72px 0px #eefff8, 72px 72px 0px #c0cacd, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #c0cacd, 72px 80px 0px #eefff8, 24px 88px 0px #eefff8, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #888899, 72px 88px 0px #c0cacd, 24px 96px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #eefff8, 40px 104px 0px #27193d, 48px 104px 0px #888899, 56px 104px 0px #c0cacd, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 24px 112px 0px #27193d, 32px 112px 0px #27193d, 40px 112px 0px #27193d, 48px 112px 0px #888899, 56px 112px 0px #c0cacd, 64px 112px 0px #eefff8, 72px 112px 0px #eefff8, 32px 120px 0px #eefff8, 40px 120px 0px #c0cacd, 48px 120px 0px #888899, 56px 120px 0px #c0cacd, 64px 120px 0px #c0cacd, 72px 120px 0px #c0cacd, 80px 120px 0px #c0cacd, 32px 128px 0px #eefff8, 40px 128px 0px #eefff8, 48px 128px 0px #c0cacd, 56px 128px 0px #888899, 64px 128px 0px #888899, 72px 128px 0px #888899, 80px 128px 0px #888899, 88px 128px 0px #c0cacd, 32px 136px 0px #27193d, 40px 136px 0px #eefff8, 48px 136px 0px #c0cacd, 56px 136px 0px #888899, 64px 136px 0px #eefff8, 72px 136px 0px #888899, 80px 136px 0px #888899, 88px 136px 0px #888899, 32px 144px 0px #27193d, 40px 144px 0px #eefff8, 48px 144px 0px #c0cacd, 56px 144px 0px #888899, 64px 144px 0px #eefff8, 72px 144px 0px #888899, 40px 152px 0px #27193d, 48px 152px 0px #27193d, 56px 152px 0px #eefff8, 64px 152px 0px #eefff8, 72px 152px 0px #888899, 40px 160px 0px #888899, 48px 160px 0px #c0cacd, 56px 160px 0px #eefff8, 64px 160px 0px #eefff8, 72px 160px 0px #888899, 40px 168px 0px #888899, 48px 168px 0px #c0cacd, 56px 168px 0px #eefff8, 64px 168px 0px #eefff8, 72px 168px 0px #888899, 40px 176px 0px #27193d, 48px 176px 0px #c0cacd, 56px 176px 0px #eefff8, 64px 176px 0px #27193d, 72px 176px 0px #27193d, 40px 184px 0px #27193d, 48px 184px 0px #c0cacd, 56px 184px 0px #27193d, 64px 184px 0px #27193d, 40px 192px 0px #888899, 48px 192px 0px #27193d, 56px 192px 0px #eefff8, 64px 192px 0px #eefff8, 40px 200px 0px #888899, 48px 200px 0px #27193d, 56px 200px 0px #c0cacd, 64px 200px 0px #eefff8, 32px 208px 0px #888899, 40px 208px 0px #888899, 48px 208px 0px #888899, 56px 208px 0px #c0cacd, 64px 208px 0px #eefff8, 24px 216px 0px #27193d, 32px 216px 0px #888899, 40px 216px 0px #c0cacd, 48px 216px 0px #a0a4af, 56px 216px 0px #888899, 64px 216px 0px #eefff8, 24px 224px 0px #27193d, 32px 224px 0px #888899, 40px 224px 0px #888899, 48px 224px 0px #a0a4af, 56px 224px 0px #888899, 64px 224px 0px #c0cacd, 72px 224px 0px #eefff8, 24px 232px 0px #888899, 32px 232px 0px #27193d, 40px 232px 0px #27193d, 48px 232px 0px #c0cacd, 56px 232px 0px #27193d, 64px 232px 0px #c0cacd, 72px 232px 0px #eefff8, 80px 232px 0px #eefff8, 88px 232px 0px #888899, 96px 232px 0px #888899;
+    }
+    33% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #c0cacd, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #eefff8, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #27193d, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #888899, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #888899, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #c0cacd, 32px 48px 0px #c0cacd, 40px 48px 0px #c0cacd, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #6b657e, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #6b657e, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #27193d, 24px 72px 0px #eefff8, 32px 72px 0px #eefff8, 40px 72px 0px #27193d, 48px 72px 0px #eefff8, 56px 72px 0px #eefff8, 64px 72px 0px #eefff8, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #27193d, 56px 80px 0px #c0cacd, 64px 80px 0px #eefff8, 72px 80px 0px #eefff8, 24px 88px 0px #c0cacd, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #eefff8, 72px 88px 0px #eefff8, 24px 96px 0px #c0cacd, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #c0cacd, 40px 104px 0px #eefff8, 48px 104px 0px #888899, 56px 104px 0px #888899, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 32px 112px 0px #888899, 40px 112px 0px #27193d, 48px 112px 0px #eefff8, 56px 112px 0px #eefff8, 64px 112px 0px #888899, 72px 112px 0px #888899, 32px 120px 0px #27193d, 40px 120px 0px #27193d, 48px 120px 0px #c0cacd, 56px 120px 0px #eefff8, 64px 120px 0px #eefff8, 72px 120px 0px #eefff8, 80px 120px 0px #eefff8, 40px 128px 0px #27193d, 48px 128px 0px #27193d, 56px 128px 0px #27193d, 64px 128px 0px #c0cacd, 72px 128px 0px #c0cacd, 80px 128px 0px #eefff8, 32px 136px 0px #c0cacd, 40px 136px 0px #eefff8, 48px 136px 0px #eefff8, 56px 136px 0px #27193d, 64px 136px 0px #27193d, 72px 136px 0px #eefff8, 32px 144px 0px #eefff8, 40px 144px 0px #eefff8, 48px 144px 0px #eefff8, 56px 144px 0px #c0cacd, 64px 144px 0px #888899, 72px 144px 0px #888899, 80px 144px 0px #eefff8, 32px 152px 0px #eefff8, 40px 152px 0px #eefff8, 48px 152px 0px #eefff8, 56px 152px 0px #c0cacd, 64px 152px 0px #888899, 72px 152px 0px #888899, 80px 152px 0px #eefff8, 32px 160px 0px #c0cacd, 40px 160px 0px #eefff8, 48px 160px 0px #c0cacd, 56px 160px 0px #c0cacd, 64px 160px 0px #27193d, 72px 160px 0px #888899, 80px 160px 0px #888899, 88px 160px 0px #eefff8, 32px 168px 0px #c0cacd, 40px 168px 0px #eefff8, 48px 168px 0px #c0cacd, 72px 168px 0px #27193d, 80px 168px 0px #888899, 88px 168px 0px #27193d, 96px 168px 0px #27193d, 40px 176px 0px #888899, 48px 176px 0px #27193d, 80px 176px 0px #27193d, 88px 176px 0px #27193d, 96px 176px 0px #27193d, 32px 184px 0px #888899, 40px 184px 0px #27193d, 48px 184px 0px #27193d, 80px 184px 0px #888899, 88px 184px 0px #888899, 96px 184px 0px #c0cacd, 32px 192px 0px #eefff8, 40px 192px 0px #c0cacd, 48px 192px 0px #c0cacd, 72px 192px 0px #888899, 80px 192px 0px #888899, 88px 192px 0px #c0cacd, 32px 200px 0px #eefff8, 40px 200px 0px #c0cacd, 64px 200px 0px #888899, 72px 200px 0px #888899, 80px 200px 0px #c0cacd, 32px 208px 0px #eefff8, 40px 208px 0px #c0cacd, 64px 208px 0px #888899, 72px 208px 0px #c0cacd, 80px 208px 0px #888899, 32px 216px 0px #eefff8, 40px 216px 0px #c0cacd, 64px 216px 0px #888899, 72px 216px 0px #888899, 80px 216px 0px #c0cacd, 32px 224px 0px #eefff8, 40px 224px 0px #eefff8, 48px 224px 0px #eefff8, 72px 224px 0px #888899, 80px 224px 0px #888899, 88px 224px 0px #c0cacd, 32px 232px 0px #c0cacd, 40px 232px 0px #c0cacd, 48px 232px 0px #c0cacd, 56px 232px 0px #eefff8, 64px 232px 0px #888899, 72px 232px 0px #888899, 80px 232px 0px #27193d, 88px 232px 0px #27193d, 96px 232px 0px #888899, 104px 232px 0px #888899;
+    }
+    66% {
+      box-shadow: 0 0 0px transparent, 24px 0 0px #eefff8, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 16px 8px 0px #eefff8, 24px 8px 0px #c0cacd, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 16px 16px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #27193d, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 16px 24px 0px #eefff8, 24px 24px 0px #c0cacd, 32px 24px 0px #c0cacd, 40px 24px 0px #eefff8, 48px 24px 0px #eefff8, 56px 24px 0px #27193d, 64px 24px 0px #27193d, 72px 24px 0px #888899, 8px 32px 0px #c0cacd, 16px 32px 0px #eefff8, 24px 32px 0px #c0cacd, 32px 32px 0px #888899, 40px 32px 0px #eefff8, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #c0cacd, 8px 40px 0px #eefff8, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #888899, 72px 40px 0px #27193d, 8px 48px 0px #eefff8, 16px 48px 0px #c0cacd, 24px 48px 0px #c0cacd, 32px 48px 0px #c0cacd, 40px 48px 0px #c0cacd, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #888899, 16px 56px 0px #eefff8, 24px 56px 0px #c0cacd, 32px 56px 0px #6b657e, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #eefff8, 72px 56px 0px #eefff8, 24px 64px 0px #6b657e, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #27193d, 48px 72px 0px #eefff8, 56px 72px 0px #eefff8, 64px 72px 0px #eefff8, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #eefff8, 72px 80px 0px #c0cacd, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #c0cacd, 72px 88px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #888899, 72px 96px 0px #888899, 80px 96px 0px #eefff8, 88px 96px 0px #eefff8, 32px 104px 0px #c0cacd, 40px 104px 0px #eefff8, 48px 104px 0px #eefff8, 56px 104px 0px #888899, 64px 104px 0px #eefff8, 72px 104px 0px #eefff8, 80px 104px 0px #eefff8, 88px 104px 0px #eefff8, 32px 112px 0px #888899, 40px 112px 0px #c0cacd, 48px 112px 0px #27193d, 56px 112px 0px #eefff8, 64px 112px 0px #eefff8, 72px 112px 0px #27193d, 32px 120px 0px #888899, 40px 120px 0px #27193d, 48px 120px 0px #c0cacd, 56px 120px 0px #eefff8, 64px 120px 0px #27193d, 72px 120px 0px #888899, 40px 128px 0px #888899, 48px 128px 0px #27193d, 56px 128px 0px #27193d, 64px 128px 0px #27193d, 72px 128px 0px #888899, 32px 136px 0px #888899, 40px 136px 0px #eefff8, 48px 136px 0px #eefff8, 56px 136px 0px #eefff8, 64px 136px 0px #c0cacd, 72px 136px 0px #c0cacd, 32px 144px 0px #c0cacd, 40px 144px 0px #eefff8, 48px 144px 0px #eefff8, 56px 144px 0px #c0cacd, 64px 144px 0px #c0cacd, 72px 144px 0px #c0cacd, 80px 144px 0px #eefff8, 32px 152px 0px #eefff8, 40px 152px 0px #eefff8, 48px 152px 0px #eefff8, 64px 152px 0px #888899, 72px 152px 0px #c0cacd, 80px 152px 0px #eefff8, 32px 160px 0px #eefff8, 40px 160px 0px #eefff8, 48px 160px 0px #eefff8, 64px 160px 0px #888899, 72px 160px 0px #c0cacd, 80px 160px 0px #eefff8, 32px 168px 0px #eefff8, 40px 168px 0px #eefff8, 48px 168px 0px #eefff8, 64px 168px 0px #888899, 72px 168px 0px #c0cacd, 80px 168px 0px #eefff8, 32px 176px 0px #27193d, 40px 176px 0px #27193d, 48px 176px 0px #27193d, 64px 176px 0px #888899, 72px 176px 0px #27193d, 80px 176px 0px #27193d, 32px 184px 0px #eefff8, 40px 184px 0px #eefff8, 48px 184px 0px #27193d, 64px 184px 0px #27193d, 72px 184px 0px #27193d, 80px 184px 0px #27193d, 32px 192px 0px #eefff8, 40px 192px 0px #c0cacd, 48px 192px 0px #c0cacd, 64px 192px 0px #888899, 72px 192px 0px #c0cacd, 24px 200px 0px #eefff8, 32px 200px 0px #c0cacd, 40px 200px 0px #c0cacd, 64px 200px 0px #888899, 72px 200px 0px #c0cacd, 16px 208px 0px #eefff8, 24px 208px 0px #c0cacd, 32px 208px 0px #c0cacd, 64px 208px 0px #888899, 72px 208px 0px #c0cacd, 8px 216px 0px #888899, 16px 216px 0px #eefff8, 24px 216px 0px #c0cacd, 64px 216px 0px #888899, 72px 216px 0px #eefff8, 16px 224px 0px #888899, 24px 224px 0px #eefff8, 64px 224px 0px #888899, 72px 224px 0px #c0cacd, 80px 224px 0px #eefff8, 8px 232px 0px #888899, 16px 232px 0px #888899, 24px 232px 0px #27193d, 32px 232px 0px #eefff8, 40px 232px 0px #888899, 48px 232px 0px #888899, 64px 232px 0px #27193d, 72px 232px 0px #27193d, 80px 232px 0px #888899, 88px 232px 0px #eefff8, 96px 232px 0px #888899;
+    }
+    100% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #c0cacd, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #27193d, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #27193d, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #eefff8, 32px 48px 0px #eefff8, 40px 48px 0px #eefff8, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #888899, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #eefff8, 48px 72px 0px #888899, 56px 72px 0px #c0cacd, 64px 72px 0px #eefff8, 72px 72px 0px #c0cacd, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #c0cacd, 72px 80px 0px #eefff8, 24px 88px 0px #eefff8, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #888899, 72px 88px 0px #c0cacd, 24px 96px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #eefff8, 40px 104px 0px #27193d, 48px 104px 0px #888899, 56px 104px 0px #c0cacd, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 24px 112px 0px #27193d, 32px 112px 0px #27193d, 40px 112px 0px #27193d, 48px 112px 0px #888899, 56px 112px 0px #c0cacd, 64px 112px 0px #eefff8, 72px 112px 0px #eefff8, 32px 120px 0px #eefff8, 40px 120px 0px #c0cacd, 48px 120px 0px #888899, 56px 120px 0px #c0cacd, 64px 120px 0px #c0cacd, 72px 120px 0px #c0cacd, 80px 120px 0px #c0cacd, 32px 128px 0px #eefff8, 40px 128px 0px #eefff8, 48px 128px 0px #c0cacd, 56px 128px 0px #888899, 64px 128px 0px #888899, 72px 128px 0px #888899, 80px 128px 0px #888899, 88px 128px 0px #c0cacd, 32px 136px 0px #27193d, 40px 136px 0px #eefff8, 48px 136px 0px #c0cacd, 56px 136px 0px #888899, 64px 136px 0px #eefff8, 72px 136px 0px #888899, 80px 136px 0px #888899, 88px 136px 0px #888899, 32px 144px 0px #27193d, 40px 144px 0px #eefff8, 48px 144px 0px #c0cacd, 56px 144px 0px #888899, 64px 144px 0px #eefff8, 72px 144px 0px #888899, 40px 152px 0px #27193d, 48px 152px 0px #27193d, 56px 152px 0px #eefff8, 64px 152px 0px #eefff8, 72px 152px 0px #888899, 40px 160px 0px #888899, 48px 160px 0px #c0cacd, 56px 160px 0px #eefff8, 64px 160px 0px #eefff8, 72px 160px 0px #888899, 40px 168px 0px #888899, 48px 168px 0px #c0cacd, 56px 168px 0px #eefff8, 64px 168px 0px #eefff8, 72px 168px 0px #888899, 40px 176px 0px #27193d, 48px 176px 0px #c0cacd, 56px 176px 0px #eefff8, 64px 176px 0px #27193d, 72px 176px 0px #27193d, 40px 184px 0px #27193d, 48px 184px 0px #c0cacd, 56px 184px 0px #27193d, 64px 184px 0px #27193d, 40px 192px 0px #888899, 48px 192px 0px #27193d, 56px 192px 0px #eefff8, 64px 192px 0px #eefff8, 40px 200px 0px #888899, 48px 200px 0px #27193d, 56px 200px 0px #c0cacd, 64px 200px 0px #eefff8, 32px 208px 0px #888899, 40px 208px 0px #888899, 48px 208px 0px #888899, 56px 208px 0px #c0cacd, 64px 208px 0px #eefff8, 24px 216px 0px #27193d, 32px 216px 0px #888899, 40px 216px 0px #c0cacd, 48px 216px 0px #a0a4af, 56px 216px 0px #888899, 64px 216px 0px #eefff8, 24px 224px 0px #27193d, 32px 224px 0px #888899, 40px 224px 0px #888899, 48px 224px 0px #a0a4af, 56px 224px 0px #888899, 64px 224px 0px #c0cacd, 72px 224px 0px #eefff8, 24px 232px 0px #888899, 32px 232px 0px #27193d, 40px 232px 0px #27193d, 48px 232px 0px #c0cacd, 56px 232px 0px #27193d, 64px 232px 0px #c0cacd, 72px 232px 0px #eefff8, 80px 232px 0px #eefff8, 88px 232px 0px #888899, 96px 232px 0px #888899;
+    }
+  }
+  @keyframes anim {
+    0% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #c0cacd, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #27193d, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #27193d, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #eefff8, 32px 48px 0px #eefff8, 40px 48px 0px #eefff8, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #888899, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #eefff8, 48px 72px 0px #888899, 56px 72px 0px #c0cacd, 64px 72px 0px #eefff8, 72px 72px 0px #c0cacd, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #c0cacd, 72px 80px 0px #eefff8, 24px 88px 0px #eefff8, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #888899, 72px 88px 0px #c0cacd, 24px 96px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #eefff8, 40px 104px 0px #27193d, 48px 104px 0px #888899, 56px 104px 0px #c0cacd, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 24px 112px 0px #27193d, 32px 112px 0px #27193d, 40px 112px 0px #27193d, 48px 112px 0px #888899, 56px 112px 0px #c0cacd, 64px 112px 0px #eefff8, 72px 112px 0px #eefff8, 32px 120px 0px #eefff8, 40px 120px 0px #c0cacd, 48px 120px 0px #888899, 56px 120px 0px #c0cacd, 64px 120px 0px #c0cacd, 72px 120px 0px #c0cacd, 80px 120px 0px #c0cacd, 32px 128px 0px #eefff8, 40px 128px 0px #eefff8, 48px 128px 0px #c0cacd, 56px 128px 0px #888899, 64px 128px 0px #888899, 72px 128px 0px #888899, 80px 128px 0px #888899, 88px 128px 0px #c0cacd, 32px 136px 0px #27193d, 40px 136px 0px #eefff8, 48px 136px 0px #c0cacd, 56px 136px 0px #888899, 64px 136px 0px #eefff8, 72px 136px 0px #888899, 80px 136px 0px #888899, 88px 136px 0px #888899, 32px 144px 0px #27193d, 40px 144px 0px #eefff8, 48px 144px 0px #c0cacd, 56px 144px 0px #888899, 64px 144px 0px #eefff8, 72px 144px 0px #888899, 40px 152px 0px #27193d, 48px 152px 0px #27193d, 56px 152px 0px #eefff8, 64px 152px 0px #eefff8, 72px 152px 0px #888899, 40px 160px 0px #888899, 48px 160px 0px #c0cacd, 56px 160px 0px #eefff8, 64px 160px 0px #eefff8, 72px 160px 0px #888899, 40px 168px 0px #888899, 48px 168px 0px #c0cacd, 56px 168px 0px #eefff8, 64px 168px 0px #eefff8, 72px 168px 0px #888899, 40px 176px 0px #27193d, 48px 176px 0px #c0cacd, 56px 176px 0px #eefff8, 64px 176px 0px #27193d, 72px 176px 0px #27193d, 40px 184px 0px #27193d, 48px 184px 0px #c0cacd, 56px 184px 0px #27193d, 64px 184px 0px #27193d, 40px 192px 0px #888899, 48px 192px 0px #27193d, 56px 192px 0px #eefff8, 64px 192px 0px #eefff8, 40px 200px 0px #888899, 48px 200px 0px #27193d, 56px 200px 0px #c0cacd, 64px 200px 0px #eefff8, 32px 208px 0px #888899, 40px 208px 0px #888899, 48px 208px 0px #888899, 56px 208px 0px #c0cacd, 64px 208px 0px #eefff8, 24px 216px 0px #27193d, 32px 216px 0px #888899, 40px 216px 0px #c0cacd, 48px 216px 0px #a0a4af, 56px 216px 0px #888899, 64px 216px 0px #eefff8, 24px 224px 0px #27193d, 32px 224px 0px #888899, 40px 224px 0px #888899, 48px 224px 0px #a0a4af, 56px 224px 0px #888899, 64px 224px 0px #c0cacd, 72px 224px 0px #eefff8, 24px 232px 0px #888899, 32px 232px 0px #27193d, 40px 232px 0px #27193d, 48px 232px 0px #c0cacd, 56px 232px 0px #27193d, 64px 232px 0px #c0cacd, 72px 232px 0px #eefff8, 80px 232px 0px #eefff8, 88px 232px 0px #888899, 96px 232px 0px #888899;
+    }
+    33% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #c0cacd, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #eefff8, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #27193d, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #888899, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #888899, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #c0cacd, 32px 48px 0px #c0cacd, 40px 48px 0px #c0cacd, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #6b657e, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #6b657e, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #27193d, 24px 72px 0px #eefff8, 32px 72px 0px #eefff8, 40px 72px 0px #27193d, 48px 72px 0px #eefff8, 56px 72px 0px #eefff8, 64px 72px 0px #eefff8, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #27193d, 56px 80px 0px #c0cacd, 64px 80px 0px #eefff8, 72px 80px 0px #eefff8, 24px 88px 0px #c0cacd, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #eefff8, 72px 88px 0px #eefff8, 24px 96px 0px #c0cacd, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #c0cacd, 40px 104px 0px #eefff8, 48px 104px 0px #888899, 56px 104px 0px #888899, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 32px 112px 0px #888899, 40px 112px 0px #27193d, 48px 112px 0px #eefff8, 56px 112px 0px #eefff8, 64px 112px 0px #888899, 72px 112px 0px #888899, 32px 120px 0px #27193d, 40px 120px 0px #27193d, 48px 120px 0px #c0cacd, 56px 120px 0px #eefff8, 64px 120px 0px #eefff8, 72px 120px 0px #eefff8, 80px 120px 0px #eefff8, 40px 128px 0px #27193d, 48px 128px 0px #27193d, 56px 128px 0px #27193d, 64px 128px 0px #c0cacd, 72px 128px 0px #c0cacd, 80px 128px 0px #eefff8, 32px 136px 0px #c0cacd, 40px 136px 0px #eefff8, 48px 136px 0px #eefff8, 56px 136px 0px #27193d, 64px 136px 0px #27193d, 72px 136px 0px #eefff8, 32px 144px 0px #eefff8, 40px 144px 0px #eefff8, 48px 144px 0px #eefff8, 56px 144px 0px #c0cacd, 64px 144px 0px #888899, 72px 144px 0px #888899, 80px 144px 0px #eefff8, 32px 152px 0px #eefff8, 40px 152px 0px #eefff8, 48px 152px 0px #eefff8, 56px 152px 0px #c0cacd, 64px 152px 0px #888899, 72px 152px 0px #888899, 80px 152px 0px #eefff8, 32px 160px 0px #c0cacd, 40px 160px 0px #eefff8, 48px 160px 0px #c0cacd, 56px 160px 0px #c0cacd, 64px 160px 0px #27193d, 72px 160px 0px #888899, 80px 160px 0px #888899, 88px 160px 0px #eefff8, 32px 168px 0px #c0cacd, 40px 168px 0px #eefff8, 48px 168px 0px #c0cacd, 72px 168px 0px #27193d, 80px 168px 0px #888899, 88px 168px 0px #27193d, 96px 168px 0px #27193d, 40px 176px 0px #888899, 48px 176px 0px #27193d, 80px 176px 0px #27193d, 88px 176px 0px #27193d, 96px 176px 0px #27193d, 32px 184px 0px #888899, 40px 184px 0px #27193d, 48px 184px 0px #27193d, 80px 184px 0px #888899, 88px 184px 0px #888899, 96px 184px 0px #c0cacd, 32px 192px 0px #eefff8, 40px 192px 0px #c0cacd, 48px 192px 0px #c0cacd, 72px 192px 0px #888899, 80px 192px 0px #888899, 88px 192px 0px #c0cacd, 32px 200px 0px #eefff8, 40px 200px 0px #c0cacd, 64px 200px 0px #888899, 72px 200px 0px #888899, 80px 200px 0px #c0cacd, 32px 208px 0px #eefff8, 40px 208px 0px #c0cacd, 64px 208px 0px #888899, 72px 208px 0px #c0cacd, 80px 208px 0px #888899, 32px 216px 0px #eefff8, 40px 216px 0px #c0cacd, 64px 216px 0px #888899, 72px 216px 0px #888899, 80px 216px 0px #c0cacd, 32px 224px 0px #eefff8, 40px 224px 0px #eefff8, 48px 224px 0px #eefff8, 72px 224px 0px #888899, 80px 224px 0px #888899, 88px 224px 0px #c0cacd, 32px 232px 0px #c0cacd, 40px 232px 0px #c0cacd, 48px 232px 0px #c0cacd, 56px 232px 0px #eefff8, 64px 232px 0px #888899, 72px 232px 0px #888899, 80px 232px 0px #27193d, 88px 232px 0px #27193d, 96px 232px 0px #888899, 104px 232px 0px #888899;
+    }
+    66% {
+      box-shadow: 0 0 0px transparent, 24px 0 0px #eefff8, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 16px 8px 0px #eefff8, 24px 8px 0px #c0cacd, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 16px 16px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #27193d, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 16px 24px 0px #eefff8, 24px 24px 0px #c0cacd, 32px 24px 0px #c0cacd, 40px 24px 0px #eefff8, 48px 24px 0px #eefff8, 56px 24px 0px #27193d, 64px 24px 0px #27193d, 72px 24px 0px #888899, 8px 32px 0px #c0cacd, 16px 32px 0px #eefff8, 24px 32px 0px #c0cacd, 32px 32px 0px #888899, 40px 32px 0px #eefff8, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #c0cacd, 8px 40px 0px #eefff8, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #888899, 72px 40px 0px #27193d, 8px 48px 0px #eefff8, 16px 48px 0px #c0cacd, 24px 48px 0px #c0cacd, 32px 48px 0px #c0cacd, 40px 48px 0px #c0cacd, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #888899, 16px 56px 0px #eefff8, 24px 56px 0px #c0cacd, 32px 56px 0px #6b657e, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #eefff8, 72px 56px 0px #eefff8, 24px 64px 0px #6b657e, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #27193d, 48px 72px 0px #eefff8, 56px 72px 0px #eefff8, 64px 72px 0px #eefff8, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #eefff8, 72px 80px 0px #c0cacd, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #c0cacd, 72px 88px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #888899, 72px 96px 0px #888899, 80px 96px 0px #eefff8, 88px 96px 0px #eefff8, 32px 104px 0px #c0cacd, 40px 104px 0px #eefff8, 48px 104px 0px #eefff8, 56px 104px 0px #888899, 64px 104px 0px #eefff8, 72px 104px 0px #eefff8, 80px 104px 0px #eefff8, 88px 104px 0px #eefff8, 32px 112px 0px #888899, 40px 112px 0px #c0cacd, 48px 112px 0px #27193d, 56px 112px 0px #eefff8, 64px 112px 0px #eefff8, 72px 112px 0px #27193d, 32px 120px 0px #888899, 40px 120px 0px #27193d, 48px 120px 0px #c0cacd, 56px 120px 0px #eefff8, 64px 120px 0px #27193d, 72px 120px 0px #888899, 40px 128px 0px #888899, 48px 128px 0px #27193d, 56px 128px 0px #27193d, 64px 128px 0px #27193d, 72px 128px 0px #888899, 32px 136px 0px #888899, 40px 136px 0px #eefff8, 48px 136px 0px #eefff8, 56px 136px 0px #eefff8, 64px 136px 0px #c0cacd, 72px 136px 0px #c0cacd, 32px 144px 0px #c0cacd, 40px 144px 0px #eefff8, 48px 144px 0px #eefff8, 56px 144px 0px #c0cacd, 64px 144px 0px #c0cacd, 72px 144px 0px #c0cacd, 80px 144px 0px #eefff8, 32px 152px 0px #eefff8, 40px 152px 0px #eefff8, 48px 152px 0px #eefff8, 64px 152px 0px #888899, 72px 152px 0px #c0cacd, 80px 152px 0px #eefff8, 32px 160px 0px #eefff8, 40px 160px 0px #eefff8, 48px 160px 0px #eefff8, 64px 160px 0px #888899, 72px 160px 0px #c0cacd, 80px 160px 0px #eefff8, 32px 168px 0px #eefff8, 40px 168px 0px #eefff8, 48px 168px 0px #eefff8, 64px 168px 0px #888899, 72px 168px 0px #c0cacd, 80px 168px 0px #eefff8, 32px 176px 0px #27193d, 40px 176px 0px #27193d, 48px 176px 0px #27193d, 64px 176px 0px #888899, 72px 176px 0px #27193d, 80px 176px 0px #27193d, 32px 184px 0px #eefff8, 40px 184px 0px #eefff8, 48px 184px 0px #27193d, 64px 184px 0px #27193d, 72px 184px 0px #27193d, 80px 184px 0px #27193d, 32px 192px 0px #eefff8, 40px 192px 0px #c0cacd, 48px 192px 0px #c0cacd, 64px 192px 0px #888899, 72px 192px 0px #c0cacd, 24px 200px 0px #eefff8, 32px 200px 0px #c0cacd, 40px 200px 0px #c0cacd, 64px 200px 0px #888899, 72px 200px 0px #c0cacd, 16px 208px 0px #eefff8, 24px 208px 0px #c0cacd, 32px 208px 0px #c0cacd, 64px 208px 0px #888899, 72px 208px 0px #c0cacd, 8px 216px 0px #888899, 16px 216px 0px #eefff8, 24px 216px 0px #c0cacd, 64px 216px 0px #888899, 72px 216px 0px #eefff8, 16px 224px 0px #888899, 24px 224px 0px #eefff8, 64px 224px 0px #888899, 72px 224px 0px #c0cacd, 80px 224px 0px #eefff8, 8px 232px 0px #888899, 16px 232px 0px #888899, 24px 232px 0px #27193d, 32px 232px 0px #eefff8, 40px 232px 0px #888899, 48px 232px 0px #888899, 64px 232px 0px #27193d, 72px 232px 0px #27193d, 80px 232px 0px #888899, 88px 232px 0px #eefff8, 96px 232px 0px #888899;
+    }
+    100% {
+      box-shadow: 0 0 0px transparent, 32px 0 0px #eefff8, 40px 0 0px #eefff8, 48px 0 0px #eefff8, 56px 0 0px #eefff8, 64px 0 0px #eefff8, 24px 8px 0px #eefff8, 32px 8px 0px #eefff8, 40px 8px 0px #eefff8, 48px 8px 0px #eefff8, 56px 8px 0px #eefff8, 64px 8px 0px #eefff8, 72px 8px 0px #eefff8, 24px 16px 0px #eefff8, 32px 16px 0px #eefff8, 40px 16px 0px #c0cacd, 48px 16px 0px #27193d, 56px 16px 0px #27193d, 64px 16px 0px #888899, 72px 16px 0px #888899, 24px 24px 0px #eefff8, 32px 24px 0px #c0cacd, 40px 24px 0px #c0cacd, 48px 24px 0px #eefff8, 56px 24px 0px #eefff8, 64px 24px 0px #27193d, 72px 24px 0px #27193d, 80px 24px 0px #888899, 16px 32px 0px #c0cacd, 24px 32px 0px #eefff8, 32px 32px 0px #c0cacd, 40px 32px 0px #27193d, 48px 32px 0px #eefff8, 56px 32px 0px #eefff8, 64px 32px 0px #eefff8, 72px 32px 0px #eefff8, 80px 32px 0px #c0cacd, 16px 40px 0px #eefff8, 24px 40px 0px #eefff8, 32px 40px 0px #eefff8, 40px 40px 0px #eefff8, 48px 40px 0px #eefff8, 56px 40px 0px #eefff8, 64px 40px 0px #eefff8, 72px 40px 0px #27193d, 80px 40px 0px #27193d, 16px 48px 0px #c0cacd, 24px 48px 0px #eefff8, 32px 48px 0px #eefff8, 40px 48px 0px #eefff8, 48px 48px 0px #c0cacd, 56px 48px 0px #c0cacd, 64px 48px 0px #c0cacd, 72px 48px 0px #c0cacd, 80px 48px 0px #888899, 24px 56px 0px #c0cacd, 32px 56px 0px #c0cacd, 40px 56px 0px #c0cacd, 48px 56px 0px #c0cacd, 56px 56px 0px #c0cacd, 64px 56px 0px #c0cacd, 72px 56px 0px #eefff8, 80px 56px 0px #eefff8, 32px 64px 0px #27193d, 40px 64px 0px #27193d, 48px 64px 0px #27193d, 56px 64px 0px #27193d, 64px 64px 0px #888899, 24px 72px 0px #c0cacd, 32px 72px 0px #eefff8, 40px 72px 0px #eefff8, 48px 72px 0px #888899, 56px 72px 0px #c0cacd, 64px 72px 0px #eefff8, 72px 72px 0px #c0cacd, 24px 80px 0px #eefff8, 32px 80px 0px #eefff8, 40px 80px 0px #eefff8, 48px 80px 0px #888899, 56px 80px 0px #c0cacd, 64px 80px 0px #c0cacd, 72px 80px 0px #eefff8, 24px 88px 0px #eefff8, 32px 88px 0px #eefff8, 40px 88px 0px #eefff8, 48px 88px 0px #888899, 56px 88px 0px #c0cacd, 64px 88px 0px #888899, 72px 88px 0px #c0cacd, 24px 96px 0px #eefff8, 32px 96px 0px #eefff8, 40px 96px 0px #eefff8, 48px 96px 0px #888899, 56px 96px 0px #c0cacd, 64px 96px 0px #c0cacd, 72px 96px 0px #eefff8, 24px 104px 0px #c0cacd, 32px 104px 0px #eefff8, 40px 104px 0px #27193d, 48px 104px 0px #888899, 56px 104px 0px #c0cacd, 64px 104px 0px #c0cacd, 72px 104px 0px #eefff8, 24px 112px 0px #27193d, 32px 112px 0px #27193d, 40px 112px 0px #27193d, 48px 112px 0px #888899, 56px 112px 0px #c0cacd, 64px 112px 0px #eefff8, 72px 112px 0px #eefff8, 32px 120px 0px #eefff8, 40px 120px 0px #c0cacd, 48px 120px 0px #888899, 56px 120px 0px #c0cacd, 64px 120px 0px #c0cacd, 72px 120px 0px #c0cacd, 80px 120px 0px #c0cacd, 32px 128px 0px #eefff8, 40px 128px 0px #eefff8, 48px 128px 0px #c0cacd, 56px 128px 0px #888899, 64px 128px 0px #888899, 72px 128px 0px #888899, 80px 128px 0px #888899, 88px 128px 0px #c0cacd, 32px 136px 0px #27193d, 40px 136px 0px #eefff8, 48px 136px 0px #c0cacd, 56px 136px 0px #888899, 64px 136px 0px #eefff8, 72px 136px 0px #888899, 80px 136px 0px #888899, 88px 136px 0px #888899, 32px 144px 0px #27193d, 40px 144px 0px #eefff8, 48px 144px 0px #c0cacd, 56px 144px 0px #888899, 64px 144px 0px #eefff8, 72px 144px 0px #888899, 40px 152px 0px #27193d, 48px 152px 0px #27193d, 56px 152px 0px #eefff8, 64px 152px 0px #eefff8, 72px 152px 0px #888899, 40px 160px 0px #888899, 48px 160px 0px #c0cacd, 56px 160px 0px #eefff8, 64px 160px 0px #eefff8, 72px 160px 0px #888899, 40px 168px 0px #888899, 48px 168px 0px #c0cacd, 56px 168px 0px #eefff8, 64px 168px 0px #eefff8, 72px 168px 0px #888899, 40px 176px 0px #27193d, 48px 176px 0px #c0cacd, 56px 176px 0px #eefff8, 64px 176px 0px #27193d, 72px 176px 0px #27193d, 40px 184px 0px #27193d, 48px 184px 0px #c0cacd, 56px 184px 0px #27193d, 64px 184px 0px #27193d, 40px 192px 0px #888899, 48px 192px 0px #27193d, 56px 192px 0px #eefff8, 64px 192px 0px #eefff8, 40px 200px 0px #888899, 48px 200px 0px #27193d, 56px 200px 0px #c0cacd, 64px 200px 0px #eefff8, 32px 208px 0px #888899, 40px 208px 0px #888899, 48px 208px 0px #888899, 56px 208px 0px #c0cacd, 64px 208px 0px #eefff8, 24px 216px 0px #27193d, 32px 216px 0px #888899, 40px 216px 0px #c0cacd, 48px 216px 0px #a0a4af, 56px 216px 0px #888899, 64px 216px 0px #eefff8, 24px 224px 0px #27193d, 32px 224px 0px #888899, 40px 224px 0px #888899, 48px 224px 0px #a0a4af, 56px 224px 0px #888899, 64px 224px 0px #c0cacd, 72px 224px 0px #eefff8, 24px 232px 0px #888899, 32px 232px 0px #27193d, 40px 232px 0px #27193d, 48px 232px 0px #c0cacd, 56px 232px 0px #27193d, 64px 232px 0px #c0cacd, 72px 232px 0px #eefff8, 80px 232px 0px #eefff8, 88px 232px 0px #888899, 96px 232px 0px #888899;
+    }
+  }
+  @-o-keyframes go {
+    0% {
+      right: -10vw;
+    }
+    100% {
+      right: 110vw;
+    }
+  }
+  @-moz-keyframes go {
+    0% {
+      right: -10vw;
+    }
+    100% {
+      right: 110vw;
+    }
+  }
+  @-webkit-keyframes go {
+    0% {
+      right: -10vw;
+    }
+    100% {
+      right: 110vw;
+    }
+  }
+  @keyframes go {
+    0% {
+      right: -10vw;
+    }
+    100% {
+      right: 110vw;
+    }
+  }
+  @-o-keyframes bg {
+    0% {
+      background: rgba(92, 194, 214, 0.5);
+    }
+    50% {
+      background: black;
+    }
+    100% {
+      background: rgba(92, 194, 214, 0.5);
+    }
+  }
+  @-moz-keyframes bg {
+    0% {
+      background: rgba(92, 194, 214, 0.5);
+    }
+    50% {
+      background: black;
+    }
+    100% {
+      background: rgba(92, 194, 214, 0.5);
+    }
+  }
+  @-webkit-keyframes bg {
+    0% {
+      background: rgba(92, 194, 214, 0.5);
+    }
+    50% {
+      background: black;
+    }
+    100% {
+      background: rgba(92, 194, 214, 0.5);
+    }
+  }
+  @keyframes bg {
+    0% {
+      background: rgba(92, 194, 214, 0.5);
+    }
+    50% {
+      background: black;
+    }
+    100% {
+      background: rgba(92, 194, 214, 0.5);
+    }
+  }
+
+
+  .red {
+    --crystal: #ff0000;
+    --reflection: rgba(255, 0, 0, 0.5);
+  }
+  
+  .purple {
+    --crystal: #ff00ff;
+    --reflection: rgba(255, 0, 255, 0.5);
+  }
+  
+  .yellow {
+    --crystal: #ffff00;
+    --reflection: rgba(255, 255, 0, 0.5);
+  }
+  
+  .green {
+    --crystal: #32ff00;
+    --reflection: rgba(50, 255, 0, 0.5);
+  }
+  
+  .blue {
+    --crystal: #008cff;
+    --reflection: rgba(0, 140, 255, 0.5);
+  }
+  
+  
+  .crystals {
+    width: 25rem;
+    height: 5rem;
+    margin-top: 10rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 75px;
+    align-self: center;
+  }
+  
+  .crystal {
+    cursor: pointer;
+    transition: all 200ms ease-out;
+  }
+  .crystal:hover {
+    margin-top: -0.5rem;
+  }
+  
+  .crystal.red .facet {
+    border-bottom: 3rem solid #ff0000;
+  }
+  .crystal.red .facet:last-of-type {
+    border-bottom-color: transparent;
+    border-top: 3rem solid #990000;
+  }
+  
+  .crystal.purple .facet {
+    border-bottom: 3rem solid #ff00ff;
+  }
+  .crystal.purple .facet:last-of-type {
+    border-bottom-color: transparent;
+    border-top: 3rem solid #990099;
+  }
+  
+  .crystal.yellow .facet {
+    border-bottom: 3rem solid #ffff00;
+  }
+  .crystal.yellow .facet:last-of-type {
+    border-bottom-color: transparent;
+    border-top: 3rem solid #999900;
+  }
+  
+  .crystal.green .facet {
+    border-bottom: 3rem solid #32ff00;
+  }
+  .crystal.green .facet:last-of-type {
+    border-bottom-color: transparent;
+    border-top: 3rem solid #1e9900;
+  }
+  
+  .crystal.blue .facet {
+    border-bottom: 3rem solid #008cff;
+  }
+  .crystal.blue .facet:last-of-type {
+    border-bottom-color: transparent;
+    border-top: 3rem solid #005499;
+  }
+  
+  .facet {
+    width: 0;
+    height: 0;
+    border: 1rem solid transparent;
+  }
+  
+  .glimmer {
+    position: absolute;
+    margin: 1.55rem 0 0 0.55rem;
+    width: 0;
+    height: 0;
+    border: 0.2rem solid transparent;
+    border-bottom: 2rem solid rgba(255, 255, 255, 0.5);
+    transform: rotate(10deg);
+    mix-blend-mode: screen;
+  }
+  
+  .shadow {
+    position: absolute;
+    margin: 4.25rem 0 0 1.05rem;
+    width: 0;
+    height: 0;
+    border: 0.2rem solid transparent;
+    border-bottom: 2rem solid rgba(0, 0, 0, 0.15);
+    transform: rotate(190deg);
+    mix-blend-mode: multiply;
+  }
+  
+  .saber {
+    margin-top: 45px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 55rem;
+    align-self: center;
+  }
+  
+  .handle {
+    width: 9rem;
+    height: 2rem;
+    background-image: linear-gradient(#202020, 50%, #333, 50%, #333);
+    box-shadow: 0 6rem 4rem rgba(0, 0, 0, 0.3);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  }
+  .flex {
+    background-image: url('../img/workshop.webp');
+    background-repeat: repeat-y;
+    background-attachment: fixed;
+    background-size: 100%;
+  }
+  .grip {
+    width: 7rem;
+    height: 0.75rem;
+    background-color: #111;
+    float: right;
+    border-bottom-left-radius: 0.75rem;
+  }
+  
+  .texture-box {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    margin: 1.4rem 0 0 0.8rem;
+  }
+  
+  .texture {
+    width: 0.3rem;
+    height: 0.75rem;
+    background-image: linear-gradient(#111, 50%, #222, 50%, #222);
+    border-radius: 0.15rem;
+    margin-left: 0.15rem;
+  }
+  
+  .switch-box {
+    width: 2rem;
+    height: 0.75rem;
+    background-image: linear-gradient(#111, 50%, #000, 50%, #000);
+    margin: 1.45rem 0 0 6rem;
+  }
+  
+  .arrow {
+    position: absolute;
+    width: 0;
+    height: 0;
+    margin-top: 1.5rem;
+    border: 1rem solid transparent;
+    border-bottom-color: white;
+    animation: hover 2s ease-in-out infinite;
+  }
+  
+  .switch {
+    width: 0.75rem;
+    height: 0.3rem;
+    background-color: crimson;
+    transform: translateY(0.6rem);
+    margin-left: 0.6rem;
+    cursor: pointer;
+  }
+  .switch:active {
+    height: 0.2rem;
+  }
+  
+  .guard {
+    width: 1rem;
+    height: 2.75rem;
+    background-image: linear-gradient(#222, 30%, #666, 30%, #666, 40%, #222, 40%, #333, 55%, #111, 55%, #111);
+    border-bottom-left-radius: 75%;
+    border-top-right-radius: 0.25rem;
+    border-bottom-right-radius: 0.15rem;
+    margin-left: -0.25rem;
+  }
+  
+  .emitter {
+    width: 1rem;
+    height: 1.5rem;
+    background-image: linear-gradient(#000, 50%, #111, 50%, #111);
+    box-shadow: 0 6rem 4rem rgba(0, 0, 0, 0.3);
+  }
+  
+  .pommel {
+    width: 1rem;
+    height: 2.5rem;
+    background-image: linear-gradient(#111, 55%, #222, 55%, #222);
+    margin-top: -0.25rem;
+    margin-left: -0.25rem;
+    float: left;
+    border-top-left-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
+  }
+  
+  .blade {
+    width: 0;
+    transition: width 1s ease-in-out;
+    height: 1.5rem;
+    background-color: #fff;
+    border-top-right-radius: 0.75rem;
+    border-bottom-right-radius: 0.75rem;
+    filter: blur(0.1rem);
+    animation: glow 150ms ease-in-out infinite, activate 1s ease-in-out forwards 1 2s;
+  }
+  
+  @keyframes glow {
+    0%, 100% {
+      box-shadow: 0 6rem 7rem var(--reflection), 0 0 5rem var(--crystal), 0 0 2rem var(--crystal), inset 0 0 1rem var(--crystal), inset 0 0 0.25rem var(--crystal);
+    }
+    50% {
+      box-shadow: 0 6rem 6.5rem var(--reflection), 0 0 4.6rem var(--crystal), 0 0 1.6rem var(--crystal), inset 0 0 0.7rem var(--crystal), inset 0 0 0.1rem var(--crystal);
+    }
+  }
+  @keyframes hover {
+    0%, 100% {
+      margin-top: 1.5rem;
+    }
+    50% {
+      margin-top: 1rem;
+    }
+  }
+
+
+  @media (max-width: 650px){
+  
+    .bottom{
+      display: grid;
+      height: 75px;
+      background-color: black;
+      width: 100%;
+      grid-template-columns: repeat(auto-fit, minmax(75px, 1fr));
+      justify-content: space-around;
+      align-items: center;
+    }
+    .twitter a img{
+      height: 35px;
+    }
+    .instagram img{
+      height: 35px;
+    }
+    .maytheforcebewithyou img{
+      height: 35px;
+    }
+    .lucasfilm img{
+      height: 20px;
+    }
+    .youtube img{
+      height: 25px;
+    }
+    .facebook img{
+      height: 35px;
+    }
+    .navigation{
+      font-size: 12pt;
+    }
+  }
+    @media (max-width: 550px){
+      .saber{
+        margin-left: 450px;
+      }
+      .header {
+        display: grid;
+        height: 120px;
+        background-color: black;
+        width: 100%;
+        grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+      }
+      .logo {
+        grid-column: 3;
+        grid-row: 1;
+        justify-self: start;
+        margin-top: 10px;
+      }
+      .logo img{
+        height: 55px;
+      }
+      .clones{
+        align-self: end;
+        grid-column: 1;
+        justify-self: center;
+      }
+      .text_header {
+        font-size: 10pt;
+        color: gold;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        grid-column: 3;
+        justify-self: end;
+        grid-row: 1;
+        align-self: end;
+        text-align: center;
+        margin-left: 15px;
+        margin-bottom: 5px;
+        margin-top:0px;
+      }
+      
+      .clones img {
+        height: 105px;
+      }
+      .grogu{
+        grid-column: 2;
+        justify-self: center;
+        align-self: center;
+      }
+      .grogu img{
+        height: 85px;
+      }
+      .disney{
+        margin-left: 0px;
+      }
+      .disney img{
+        height: 45px;
+      }
+      .r2d2 {
+        transform: scaleX(-1);
+        grid-column: 5;
+        align-self: center;
+        justify-self: end;
+      }
+      .r2d2 img{
+        height: 85px;
+      }
+  }

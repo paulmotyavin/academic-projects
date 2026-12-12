@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.log
+.venv*/
+.env
+.env.*
+!.env.example
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+google-services.json
+*serviceAccount*.json
+*.jks
+*.keystore
+*.apk
+
+# Local assets excluded from the reviewable Git snapshot
+/android/app/src/main/res/font/stolzl_*.otf
+/android/app/src/main/res/raw/splashscreen.json
+/android/app/src/main/res/raw/loading.json
+/android/app/src/main/res/drawable/telegram_logo.png
+/android/app/src/main/res/mipmap-*/*.webp
+/backend/res/fonts/Stolzl-*.ttf
+/bot/resources/imgs/*.png

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".HomeFragment">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/scanned_recycler"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                tools:listitem="@layout/scanned_card"
+                />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/scan_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintLeft_toLeftOf="parent"
+                app:layout_constraintRight_toRightOf="parent"
+                android:text="Сканировать"
+                android:drawablePadding="7dp"
+                android:paddingStart="15dp"
+                android:paddingEnd="15dp"
+                android:fontFamily="@font/neue_machina_ultrabold"
+                android:textSize="18sp"
+                android:paddingTop="5dp"
+                android:textColor="@color/black"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginBottom="25dp"
+                android:drawableStart="@drawable/qr_code"
+                android:background="@drawable/rounded_button"
+                />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</FrameLayout>

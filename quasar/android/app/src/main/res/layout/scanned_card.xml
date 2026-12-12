@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:layout_margin="15dp"
+    app:cardCornerRadius="15dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/grey"
+        android:orientation="vertical">
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/expand_button"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:background="@drawable/ic_down"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/other_info"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:backgroundTint="@color/light_water"
+            android:layout_marginEnd="10dp"/>
+
+
+        <TextView
+            android:id="@+id/hallNumberS"
+            style="@style/TextAppearance.AppCompat.Medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Зал №4"
+            android:layout_marginStart="10dp"
+            android:textSize="16sp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:fontFamily="@font/neue_machina_ultrabold"
+            android:textColor="@color/light_water"
+            app:layout_constraintTop_toBottomOf="@id/nameFilmS"
+            android:foreground="?selectableItemBackground" />
+
+        <TextView
+            android:id="@+id/nameFilmS"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Название фильма"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="15dp"
+            android:textSize="20sp"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:fontFamily="@font/neue_machina_ultrabold"
+            android:textColor="@color/light_water"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/other_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="5dp"
+            android:layout_marginTop="-15dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/hallNumberS"
+            app:layout_constraintBottom_toTopOf="@id/expandable_layout">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                app:layout_constraintStart_toStartOf="parent"
+                android:layout_marginBottom="5dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/second_column"
+                android:id="@+id/first_column">
+
+                <TextView
+                    android:id="@+id/dateScan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="27 апреля"
+                    android:textColor="@color/light_water"
+                    android:textSize="15sp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:fontFamily="@font/neue_machina_ultrabold"/>
+
+                <TextView
+                    android:id="@+id/timeScan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="15:10"
+                    android:textColor="@color/light_water"
+                    android:textSize="16sp"
+                    app:layout_constraintTop_toBottomOf="@id/dateScan"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:fontFamily="@font/neue_machina_ultrabold"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                app:layout_constraintStart_toEndOf="@id/first_column"
+                app:layout_constraintEnd_toStartOf="@id/third_column"
+                android:id="@+id/second_column">
+
+                <TextView
+                    android:id="@+id/rowTicket"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ряд"
+                    android:textColor="@color/light_water"
+                    android:textSize="15sp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:fontFamily="@font/neue_machina_ultrabold"/>
+
+                <TextView
+                    android:id="@+id/rowValueScan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="121"
+                    android:textColor="@color/light_water"
+                    android:textSize="16sp"
+                    app:layout_constraintTop_toBottomOf="@id/rowTicket"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:fontFamily="@font/neue_machina_ultrabold"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:id="@+id/third_column"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/second_column">
+
+                <TextView
+                    android:id="@+id/placeTicket"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Место"
+                    android:textColor="@color/light_water"
+                    android:textSize="15sp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:fontFamily="@font/neue_machina_ultrabold"/>
+
+                <TextView
+                    android:id="@+id/placeValueScan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="50"
+                    android:textColor="@color/light_water"
+                    android:textSize="16sp"
+                    app:layout_constraintTop_toBottomOf="@id/placeTicket"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    android:fontFamily="@font/neue_machina_ultrabold"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <net.cachapa.expandablelayout.ExpandableLayout
+            android:id="@+id/expandable_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/grey"
+            app:el_expanded="true"
+            app:layout_constraintTop_toBottomOf="@id/other_info"
+            app:el_duration="300">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginBottom="5dp">
+
+
+                <TextView
+                    android:id="@+id/scannedDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:drawableStart="@drawable/time"
+                    android:gravity="center"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    android:layout_marginStart="10dp"
+                    android:text="21.04.2005 10:15"
+                    android:fontFamily="@font/neue_machina_ultrabold"
+                    android:drawablePadding="5dp"
+                    android:textColor="@color/light_water"/>
+
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+        </net.cachapa.expandablelayout.ExpandableLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

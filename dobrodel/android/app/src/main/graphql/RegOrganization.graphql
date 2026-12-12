@@ -1,0 +1,6 @@
+mutation RegOrganization($input: OrganizationInput!){
+    createOrganization(organizationInput: $input) {
+        id
+        name
+    }
+}

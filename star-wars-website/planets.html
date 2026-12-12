@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/png" href="img/icon_corusantpng.png">
+    <link rel="stylesheet" href="css/planets.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <title>Планеты</title>
+</head>
+<body>
+    <video id="video-player" src="/img/hyperspeed1.mp4"></video>
+    <video id="video-player1" ></video>
+    <audio id="myAudio" src="img/fly.mp3"></audio>
+    <button onclick="topFunction()" id="myBtn" title="Вверх"><img src="img/fighter.webp" height="35px" alt="Истрибитель"></button> 
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    <div class="flex">
+        <div class="header">
+            <div class="clones">
+                <img src="img/clones.png" alt="Клоны">
+            </div>
+            <div class="grogu">
+                <img src="img/grogu.webp" height="150" alt="Грогу">
+            </div>
+            <div class="text_header">
+                ВСЁ О ЗВЕЗДНЫХ ВОЙНАХ
+            </div>
+            <div class="logo">
+                <img src="img/name_starwars2.png" alt="Звёздные войны">
+            </div>
+            <div class="disney">
+                <img src="img/disney.png" alt="Иконка Disney">
+            </div>
+            <div class="r2d2">
+                <img src="img/r2d2.png" alt="R2-D2">
+            </div>
+        </div>
+        
+        <div class="navigation">
+            <div class="nav1">
+                <a href="main.html" onclick="playVideo(event)"><b>Главная</b></a>
+            </div>
+            <div class="nav2">
+                <a href="history.html" onclick="playVideo(event)"><b>История создания</b></a>
+            </div>
+            <div class="nav3">
+                <a href="heroes.html" onclick="playVideo(event)"><b>Герои</b></a>
+            </div>
+            <div class="nav4">
+                <a href="planets.html" onclick="playVideo(event)"><b>Планеты</b></a>
+            </div>
+            <div class="nav5">
+                <a href="lightsabers.html" onclick="playVideo(event)"><b>Световые мечи</b></a>
+            </div>
+        </div>
+        <div class="middle">
+            <div class="name">ПЛАНЕТЫ</div>
+            <div class="block1">
+                <div class="text1">
+                    <a href="img/Naboo tour.mp4" onclick="playVideo1(event)">НАБУ</a>
+                </div>
+                <div class="text2">
+                    Планета в секторе Чоммелль около Внешнего Кольца. Населена двумя независимыми друг от друга обществами — гунганами, обитающими в подводных городах, и набуанцами — людьми, заселяющими поверхность планеты. Родной мир Падме Амидалы Наберри и Джа-Джа Бинкса, а также сенатора и будущего императора Палпатина. 
+                </div>
+            </div>
+            <img src="img/nabu1.jpg" alt="">
+            <img src="img/nabu2.webp" alt="">
+            <img src="img/nabu3.jpg" alt="">
+            <img src="img/nabu4.png" alt="">
+            <img src="img/nabu5.png" alt="">
+            <div class="block2">
+                <div class="text1">
+                    <a href="img/Coruscant tour.mp4" onclick="playVideo1(event)">Корусант</a>
+                </div>
+                <div class="text2">
+                    Сверкающая планета, расположенная в сердце Галактики. Корусант тысячелетиями был политическим центром Галактики, где принимались самые важные решения, затрагивающие жизни триллионов. С зари межзвездной истории за одним единственным словом «Корусант» скрывалось бесспорное средоточие власти, силы, законности, истории и культуры.
+                </div>
+            </div>
+            <img src="img/corus1.jpg" alt="">
+            <img src="img/corus2.jpg" alt="">
+            <img src="img/corus3.jpg" alt="">
+            <img src="img/corus4.jpg" alt="">
+            <img src="img/corus5.webp" alt="">
+            <div class="block3">
+                <div class="text1">
+                    <a href="img/tatooine.mp4" onclick="playVideo1(event)">Татуин</a>
+                </div>
+                <div class="text2">
+                    Планета Внешнего Кольца, расположенная в отдаленном крае Галактики. Она находится на пересечении многих гиперпространственных маршрутов, а потому многие торговцы используют космопорт Мос-Эйсли в качестве пересадочного пункта. Далекий от бдительных глаз Галактической Империи, Татуин стал пристанищем для различного рода авантюристов — контрабандистов, наёмников, охотников за головами (в том числе Бобы Фетта).
+                </div>
+            </div>
+            <img src="img/tat1.jpg" alt="">
+            <img src="img/tat2.jpg" alt="">
+            <img src="img/tat3.jpg" alt="">
+            <img src="img/tat4.webp" alt="">
+            <img src="img/tat5.webp" alt="">
+            <div class="block4">
+                <div class="text1">
+                    <a href="img/hoth.mp4" onclick="playVideo1(event)">Хот</a>
+                </div>
+                <div class="text2">
+                    Шестая планета в системе того же самого названия, расположена в Коридоре Исона в отдалении от цивилизации. Поверхность планеты — одна непрерывная корка льда и снега, сломанная лишь снежными горными хребтами и ледниками. Любопытно, что его две главных разновидности животных весьма большие, несмотря на очевидный недостаток еды. Таунтаун — животное, покрытое густой шерстью, питается лишайником, найденном во многих ледяных пещерах.                </div>
+            </div>
+            <img src="img/hoth1.jpeg" alt="">
+            <img src="img/hoth2.avif" alt="">
+            <img src="img/hoth3.jpg" alt="">
+            <img src="img/hoth4.jpg" alt="">
+            <img src="img/hoth5.jpg" alt="">
+            <div class="block5">
+                <div class="text1">
+                    <a href="img/endor.mp4" onclick="playVideo1(event)">Эндор</a>
+                </div>
+                <div class="text2">
+                    небольшой лесистый спутник, находившийся во Внешнем Кольце, являвшийся родной планетой расы эвоков. На протяжении долгой истории галактики пришельцы из других миров часто посещали Эндор для охоты на эвоков ради их мяса, которое шло на приготовление популярного во Внешнем Колце вяленого мяса эвоков.
+                </div>
+            </div>
+            <img src="img/endor1.jpeg" alt="">
+            <img src="img/endor2.jpg" alt="">
+            <img src="img/endor3.jpeg" alt="">
+            <img src="img/endor4.jpg" alt="">
+            <img src="img/endor5.jpg" alt="">
+        </div>
+        <div class="bottom">
+            <div class="twitter">
+                <a target="_blank" href="https://twitter.com/starwars"><img src="img/twitter.png" height="75" alt="Твиттер"></a>
+            </div>
+            <div class="instagram">
+                <a target="_blank" href="https://www.instagram.com/starwars/"><img src="img/instagram.png" height="75" alt="Инстаграм"></a>
+            </div>
+            <div class="maytheforcebewithyou">
+                <img target="_blank" src="img/maytheforcebewithyou.png" height="75" alt="Да пребудет с тобой сила">
+            </div>
+            <div class="lucasfilm">
+                <img target="_blank" src="img/lucasfilm.png" height="50" alt="Да пребудет с тобой сила">
+            </div>
+            <div class="youtube">
+                <a target="_blank" href="https://www.youtube.com/user/starwars"><img src="img/youtube.png" height="50" alt="Ютуб"></a>
+            </div>
+            <div class="facebook">
+                <a target="_blank" href="https://www.facebook.com/StarWars"><img src="img/facebook.png" height="75" alt="Фейсбук"></a>
+            </div>
+        </div>
+    </div>
+    <script src="scripts/up.js"></script>
+    <script src="scripts/hyperspeed.js"></script>
+    <script src="scripts/soundtrack.js"></script>
+    <script src="scripts/video.js"></script>
+</body>
+</html>

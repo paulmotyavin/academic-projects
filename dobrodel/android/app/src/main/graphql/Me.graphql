@@ -1,0 +1,14 @@
+query Me($token: String!) {
+    me(token: $token){
+        id
+        surname
+        name
+        role
+        birthDate
+        email
+        phone
+        points
+        createdAt
+        avatarUrl
+    }
+}

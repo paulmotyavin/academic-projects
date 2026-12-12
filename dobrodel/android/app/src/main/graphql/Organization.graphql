@@ -1,0 +1,18 @@
+query Organization($userid: Int!) {
+    organizationByUser(userId: $userid){
+        id
+        name
+        description
+        contactPhone
+        contactEmail
+        documents
+        status
+        createdBy{
+            id
+            surname
+            name
+            role
+        }
+        createdAt
+    }
+}

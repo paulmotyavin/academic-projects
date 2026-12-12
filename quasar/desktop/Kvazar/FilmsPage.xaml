@@ -1,0 +1,133 @@
+﻿<Page x:Class="Kvazar.FilmsPage"
+  xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+  xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+  xmlns:lottie="clr-namespace:LottieSharp.WPF;assembly=LottieSharp"
+  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+  xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+  xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+  xmlns:svgc1="http://sharpvectors.codeplex.com/svgc/"
+  xmlns:local="clr-namespace:Kvazar"
+  mc:Ignorable="d"
+  d:DesignHeight="768" d:DesignWidth="1366"
+  Title="ProfilePage">
+    <Border CornerRadius="0,0,15,0" Background="#edf2fb">
+        <Grid Background="Transparent">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="0.5*"/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition Width="0.5*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="0.4*"/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition Height="0.4*"/>
+            </Grid.RowDefinitions>
+            <Border CornerRadius="15" BorderBrush="Gray" Background="#FFFF3154" BorderThickness="0.3" Grid.Row="0" Grid.Column="1" Grid.RowSpan="16" Grid.ColumnSpan="11">
+                <StackPanel HorizontalAlignment="Right" VerticalAlignment="Top" Orientation="Vertical">
+                    <TextBlock Text="Фильмы" FontSize="39pt" FontFamily="pack://application:,,,/fonts/#Neue Machina Ultrabold" Foreground="White" Margin="7,7,10,0"/>
+                </StackPanel>
+            </Border>
+            <Button Name="DeleteBtn" Grid.Row="14" Grid.Column="8" Content="{materialDesign:PackIcon Kind=Delete, Size=45}"  FontFamily="pack://application:,,,/fonts/#Neue Machina Ultrabold" Foreground="White" FontSize="24pt" Height="50" materialDesign:ButtonAssist.CornerRadius="5" Background="#0F14A7" Click="DeleteBtn_Click" />
+            <Button Name="EditBtn" Grid.Row="14" Grid.Column="9" Content="{materialDesign:PackIcon Kind=Edit, Size=40}"  FontFamily="pack://application:,,,/fonts/#Neue Machina Ultrabold" Foreground="White" FontSize="24pt" Height="50" materialDesign:ButtonAssist.CornerRadius="5" Background="#0F14A7" Click="EditBtn_Click" />
+            <Button Name="AddBtn" Grid.Row="14" Grid.Column="10" Content="{materialDesign:PackIcon Kind=Plus, Size=45}" FontFamily="pack://application:,,,/fonts/#Neue Machina Ultrabold" Foreground="White" FontSize="24pt" Height="50" materialDesign:ButtonAssist.CornerRadius="5" Background="#0F14A7" Click="AddBtn_Click" />
+            <Border Background="#0F14A7" Grid.Row="3" Grid.Column="1" Grid.ColumnSpan="6" Grid.RowSpan="12" CornerRadius="10" Margin="50,0,0,0">
+                <ListBox Name="FilmsList" FontSize="20pt" FontFamily="pack://application:,,,/fonts/#Neue Machina Ultrabold" ScrollViewer.CanContentScroll="True" ScrollViewer.HorizontalScrollBarVisibility="Visible" Foreground="White" BorderBrush="White" SelectionChanged="FilmsList_SelectionChanged">
+                    <ListBox.ItemContainerStyle>
+                        <Style TargetType="ListBoxItem" BasedOn="{StaticResource MaterialDesignListBoxItem}">
+                            <Setter Property="Background" Value="#edf2fb"/>
+                            <Setter Property="Margin" Value="20,20,20,10"/>
+                            <Setter Property="Template">
+                                <Setter.Value>
+                                    <ControlTemplate TargetType="ListBoxItem">
+                                        <Border Background="{TemplateBinding Background}" CornerRadius="10" Padding="5">
+                                            <ContentPresenter/>
+                                        </Border>
+                                    </ControlTemplate>
+                                </Setter.Value>
+                            </Setter>
+                            <Style.Triggers>
+                                <Trigger Property="IsMouseOver" Value="True">
+                                    <Setter Property="Background" Value="#FF8EA2"/>
+                                </Trigger>
+                                <Trigger Property="IsSelected" Value="True">
+                                    <Setter Property="Background" Value="#FFFF3154"/>
+                                </Trigger>
+                            </Style.Triggers>
+                        </Style>
+                    </ListBox.ItemContainerStyle>
+                    
+                    <ListBox.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid Columns="2" HorizontalAlignment="Center" VerticalAlignment="Top"/>
+                        </ItemsPanelTemplate>
+                    </ListBox.ItemsPanel>
+                </ListBox>
+            </Border>
+            <TextBox Name="nameTbx" Grid.Row="4" Grid.Column="8" Grid.ColumnSpan="3" BorderBrush="#FFFFFF" Margin="0,10,0,10" materialDesign:HintAssist.Hint="Название" Padding="10,0,0,0" FontSize="20pt" Background="#FF8EA2" materialDesign:TextFieldAssist.TextFieldCornerRadius="5" FontFamily="pack://application:,,,/fonts/#HelveticaNeueCyr" Foreground="White"/>
+            <TextBox Name="descriptionTbx" Grid.Row="5" Grid.Column="8" Grid.ColumnSpan="3" Margin="0,10,0,10" Grid.RowSpan="3" TextWrapping="Wrap" BorderBrush="#FFFFFF"  materialDesign:HintAssist.Hint="Описание" Padding="10,0,0,0" FontSize="20pt" Background="#FF8EA2" materialDesign:TextFieldAssist.TextFieldCornerRadius="5" FontFamily="pack://application:,,,/fonts/#HelveticaNeueCyr" Foreground="White"/>
+            <ComboBox Name="genreCbx" Grid.Row="8" TextSearch.TextPath="Content" Grid.Column="8" Grid.ColumnSpan="3" Margin="0,10,0,10" BorderBrush="#FFFFFF"  materialDesign:HintAssist.Hint="Жанр" Padding="10,0,10,0" FontSize="20pt" IsEditable="True" Background="#FF8EA2" materialDesign:TextFieldAssist.TextFieldCornerRadius="5" FontFamily="pack://application:,,,/fonts/#HelveticaNeueCyr" Foreground="White">
+                <ComboBoxItem Background="Black" Foreground="White">Комедии</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Мультфильмы</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Ужасы</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Фантастика</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Триллеры</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Боевики</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Мелодрамы</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Детективы</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Приключения</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Фэнтези</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Военные</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Семейные</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Аниме</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Исторические</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Драмы</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Документальные</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Детские</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Криминал</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Биографии</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Вестерны</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Фильмы-нуар</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Спортивные</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Реальное ТВ</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Короткометражки</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Музыкальные</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Мюзиклы</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Ток-шоу</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">Игры</ComboBoxItem>
+            </ComboBox>
+            <TextBox Name="posterTbx" Grid.Row="9" Grid.Column="8" Grid.ColumnSpan="3" Margin="0,10,0,10" BorderBrush="#FFFFFF" materialDesign:HintAssist.Hint="Постер" Padding="10,0,0,0" FontSize="20pt" Background="#FF8EA2" materialDesign:TextFieldAssist.TextFieldCornerRadius="5" FontFamily="pack://application:,,,/fonts/#HelveticaNeueCyr" Foreground="White"/>
+            <TextBox Name="durationTbx" Grid.Row="10" Grid.Column="8" Grid.ColumnSpan="3" Margin="0,10,0,10" BorderBrush="#FFFFFF" materialDesign:HintAssist.Hint="Продолжительность" Padding="10,0,0,0" FontSize="20pt" Background="#FF8EA2" materialDesign:TextFieldAssist.TextFieldCornerRadius="5" FontFamily="pack://application:,,,/fonts/#HelveticaNeueCyr" Foreground="White"/>
+            <TextBox Name="trailerTbx" Grid.Row="12" Grid.Column="8" Grid.ColumnSpan="3" Margin="0,10,0,10" BorderBrush="#FFFFFF" materialDesign:HintAssist.Hint="Трейлер" Padding="10,0,0,0" FontSize="20pt" Background="#FF8EA2" materialDesign:TextFieldAssist.TextFieldCornerRadius="5" FontFamily="pack://application:,,,/fonts/#HelveticaNeueCyr" Foreground="White"/>
+            <ComboBox Name="ageLimitCbx" Grid.Row="11" Grid.Column="8" Grid.ColumnSpan="3" Margin="0,10,0,10" BorderBrush="#FFFFFF" materialDesign:HintAssist.Hint="Ограничение" Padding="10,0,10,0" FontSize="20pt" Background="#FF8EA2" materialDesign:TextFieldAssist.TextFieldCornerRadius="5" FontFamily="pack://application:,,,/fonts/#HelveticaNeueCyr" Foreground="White">
+                <ComboBoxItem Background="Black" Foreground="White">0+</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">6+</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">12+</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">16+</ComboBoxItem>
+                <ComboBoxItem Background="Black" Foreground="White">18+</ComboBoxItem>
+            </ComboBox>
+            <lottie:LottieAnimationView Name="LottieAnim" RepeatCount="-1" Visibility="Hidden" ResourcePath="pack://application:,,,/imgs/lottie.json" AutoPlay="True" Grid.Row="8" Grid.Column="3" Margin="45,0,0,0" Grid.ColumnSpan="2" Grid.RowSpan="2"/>
+        </Grid>
+    </Border>
+</Page>

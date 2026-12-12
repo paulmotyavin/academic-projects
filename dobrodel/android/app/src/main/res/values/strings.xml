@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ДоброДел</string>
+    <string name="title_activity_auth">AuthActivity</string>
+    <string name="title_activity_reg">RegActivity</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_volunteer">VolunteerActivity</string>
+    <string name="title_activity_organizer">OrganizerActivity</string>
+    <string name="title_activity_add_project">AddProjectActivity</string>
+    <string name="title_activity_map_selection">MapSelectionActivity</string>
+    <string name="title_activity_detail_project">DetailProjectActivity</string>
+    <string name="title_activity_participants">ParticipantsActivity</string>
+    <string name="title_activity_registrations">RegistrationsActivity</string>
+    <string name="title_activity_qrscanner">QRScannerActivity</string>
+    <string name="title_activity_all_projects">AllProjectsActivity</string>
+    <string name="title_activity_volunteer_projects">VolunteerProjectsActivity</string>
+    <string name="title_activity_organizer_projects">OrganizerProjectsActivity</string>
+    <string name="title_activity_profile">ProfileActivity</string>
+    <string name="title_activity_edit_project">EditProjectActivity</string>
+    <string name="title_activity_rewards">RewardsActivity</string>
+    <string name="title_activity_achievements">AchievementsActivity</string>
+    <string name="title_activity_statistics">StatisticsActivity</string>
+    <string name="title_activity_password_reset">PasswordResetActivity</string>
+</resources>

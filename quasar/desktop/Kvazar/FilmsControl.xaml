@@ -1,0 +1,31 @@
+﻿<UserControl x:Class="Kvazar.FilmsControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Kvazar"
+             mc:Ignorable="d" 
+             Height="250" Width="200">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Image Name="posterImg" Grid.Column="0" Width="200" Height="200" Grid.Row="0" Grid.ColumnSpan="8" Grid.RowSpan="5"/>
+        <TextBlock x:Name="NameTb" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" Grid.Column="0" Grid.Row="6" Grid.ColumnSpan="8" Text="Фильм" TextAlignment="Center" HorizontalAlignment="Center" Foreground="Black" VerticalAlignment="Center" FontSize="14pt" />
+    </Grid>
+</UserControl>

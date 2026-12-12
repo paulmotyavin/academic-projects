@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:height="24dp" android:viewportHeight="24" android:viewportWidth="24" android:width="24dp">
+      
+    <path android:fillColor="@color/red" android:fillType="evenOdd" android:pathData="M1.25,4C1.25,2.481 2.481,1.25 4,1.25H8C8.414,1.25 8.75,1.586 8.75,2C8.75,2.414 8.414,2.75 8,2.75H4C3.31,2.75 2.75,3.31 2.75,4V8C2.75,8.414 2.414,8.75 2,8.75C1.586,8.75 1.25,8.414 1.25,8V4Z"/>
+      
+    <path android:fillColor="@color/red" android:fillType="evenOdd" android:pathData="M20,1.25C21.519,1.25 22.75,2.481 22.75,4L22.75,8C22.75,8.414 22.414,8.75 22,8.75C21.586,8.75 21.25,8.414 21.25,8L21.25,4C21.25,3.31 20.69,2.75 20,2.75L16,2.75C15.586,2.75 15.25,2.414 15.25,2C15.25,1.586 15.586,1.25 16,1.25L20,1.25Z"/>
+      
+    <path android:fillColor="@color/red" android:fillType="evenOdd" android:pathData="M22.75,20C22.75,21.519 21.519,22.75 20,22.75L16,22.75C15.586,22.75 15.25,22.414 15.25,22C15.25,21.586 15.586,21.25 16,21.25L20,21.25C20.69,21.25 21.25,20.69 21.25,20L21.25,16C21.25,15.586 21.586,15.25 22,15.25C22.414,15.25 22.75,15.586 22.75,16L22.75,20Z"/>
+      
+    <path android:fillColor="@color/red" android:fillType="evenOdd" android:pathData="M1.25,20C1.25,21.519 2.481,22.75 4,22.75L8,22.75C8.414,22.75 8.75,22.414 8.75,22C8.75,21.586 8.414,21.25 8,21.25L4,21.25C3.31,21.25 2.75,20.69 2.75,20L2.75,16C2.75,15.586 2.414,15.25 2,15.25C1.586,15.25 1.25,15.586 1.25,16L1.25,20Z"/>
+    
+</vector>

@@ -1,0 +1,32 @@
+query Rewards($userId: Int!) {
+    rewards(userId: $userId) {
+        id
+        name
+        description
+        imageUrl
+        isRedeemed
+        requiredPoints
+        count
+    }
+    myRewards(userId: $userId) {
+        id
+        name
+        description
+        imageUrl
+        redeemedAt
+    }
+    pointTransactions(userId: $userId) {
+        id
+        amount
+        type
+        description
+        createdAt
+    }
+}
+
+mutation RedeemReward($userId: Int!, $rewardId: Int!) {
+    redeemReward(userId: $userId, rewardId: $rewardId) {
+        id
+        isRedeemed
+    }
+}

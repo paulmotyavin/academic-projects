@@ -1,0 +1,134 @@
+query Users {
+    users {
+        id
+        surname
+        name
+        birthDate
+        role
+        email
+        phone
+        createdAt
+        points
+    }
+}
+
+query UserReviews($volunteerId: Int!){
+    userReviews(volunteerId: $volunteerId){
+        id
+        organizer {
+            id
+            surname
+            name
+            avatarUrl
+            birthDate
+        }
+        volunteer {
+            id
+            surname
+            name
+            avatarUrl
+            birthDate
+        }
+        rating
+        comment
+        isVisible
+        createdAt
+    }
+}
+
+mutation CreateUserReview($userReviewInput: UserReviewInput!){
+    createUserReview(reviewInput: $userReviewInput){
+        id
+        organizer {
+            id
+            surname
+            name
+            avatarUrl
+            birthDate
+        }
+        volunteer {
+            id
+            surname
+            name
+            avatarUrl
+            birthDate
+        }
+        rating
+        comment
+        isVisible
+        createdAt
+    }
+}
+
+mutation UpdateEmail($userId: Int!, $email: String) {
+    updateUser(
+        userId: $userId
+        email: $email
+    ) {
+        id
+        email
+    }
+}
+
+mutation UpdateAvatarUrl($userId: Int!, $avatarUrl: String) {
+    updateUser(
+        userId: $userId
+        avatarUrl: $avatarUrl
+    ) {
+        id
+        avatarUrl
+    }
+}
+
+mutation UpdatePassword($userId: Int!, $oldPassword: String, $newPassword: String) {
+    updateUser(
+        userId: $userId
+        oldPassword: $oldPassword,
+        newPassword: $newPassword
+    ) {
+        id
+    }
+}
+
+query GetUserAchievementsWithProgress($userId: Int!) {
+    userAchievementsWithProgress(userId: $userId) {
+        achievement {
+            id
+            name
+            description
+            imageUrl
+            type
+            criteria
+        }
+        isAchieved
+        progress
+        requiredCount
+    }
+}
+
+query getUserCertificates($userId: Int!) {
+    myCertificates(userId: $userId) {
+        id
+        createdAt
+        fileUrl
+        project {
+            title
+            startDate
+            organization {
+                name
+            }
+        }
+    }
+}
+
+mutation requestPasswordReset($phone: String!){
+    requestPasswordReset(phone: $phone)
+}
+
+mutation verifyResetCode($phone: String!, $code: String!){
+    verifyResetCode(phone: $phone, code: $code)
+}
+
+mutation resetPassword($phone: String!, $code: String!, $newPassword: String!){
+    resetPassword(phone: $phone, code: $code, newPassword: $newPassword)
+}

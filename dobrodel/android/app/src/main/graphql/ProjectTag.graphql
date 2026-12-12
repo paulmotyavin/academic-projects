@@ -1,0 +1,14 @@
+mutation ProjectTag($projectTagInput: ProjectTagInput!){
+    createProjectTag(projectTagInput: $projectTagInput){
+        projectId {
+            id
+        }
+        tagId {
+            id
+        }
+    }
+}
+
+mutation DeleteProjectTag($projectId: Int!, $tagId: Int!){
+    deleteProjectTag(projectId: $projectId, tagId: $tagId)
+}

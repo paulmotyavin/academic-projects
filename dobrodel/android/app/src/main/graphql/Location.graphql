@@ -1,0 +1,7 @@
+mutation Location($locationInput: LocationInput!) {
+    createLocation(locationInput: $locationInput){
+        id
+        address
+        geom
+    }
+}

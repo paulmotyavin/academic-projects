@@ -1,0 +1,37 @@
+* {
+    box-sizing: border-box;
+  }
+  :root {
+    --beam-hue: 90;
+  }
+  body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: #0a0a0a;
+  }
+  .lightsaber {
+    width: clamp(10px, 4vmin, 44px);
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%, 0);
+  }
+  .lightsaber__drag {
+    height: 44px;
+    width: 44px;
+  }
+  .beam__bleed rect {
+    fill: hsl(var(--beam-hue), 90%, 50%);
+  }
+  .beam__core rect {
+    fill: hsl(var(--beam-hue), 90%, 95%);
+  }
+  .svg-saber {
+    position: absolute;
+    bottom: 0;
+    transform: translate(0, 21.25%);
+    left: 0;
+    overflow: visible !important;
+    display: none;
+  }

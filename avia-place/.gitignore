@@ -1,0 +1,22 @@
+# IDE, dependency cache and generated output
+.vs/
+.idea/
+packages/
+bin/
+obj/
+Debug/
+Release/
+*.user
+*.log
+*.pfx
+*.snk
+*.msi
+*.bak
+
+# Local original media
+/AviaPlace/imgs/
+/AviaPlace/Fonts/Blazma-Regular.ttf
+/AviaPlace/Fonts/fontick.otf
+/AviaPlace/lottie_sharp.ico
+/AviaPlace/icon-for-desktop-app-with-planes-and-tickets-full_1_.ico
+/AviaPlace/images/

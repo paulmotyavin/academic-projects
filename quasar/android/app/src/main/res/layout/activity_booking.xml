@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".BookingActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/up_bar">
+
+        <ImageButton
+            android:id="@+id/go_back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/arrow_left"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:layout_margin="5dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintLeft_toRightOf="@id/go_back"
+            android:text="Покупка билета"
+            app:layout_constraintRight_toRightOf="parent"
+            android:fontFamily="@font/neue_machina_ultrabold"
+            android:textColor="@color/light_water"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:gravity="center"
+            android:layout_marginStart="5dp"
+            android:textSize="30sp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/film_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="26sp"
+        android:fontFamily="@font/neue_machina_ultrabold"
+        app:layout_constraintTop_toBottomOf="@id/up_bar"
+        android:layout_marginStart="15dp"
+        android:textColor="@color/light_water"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:id="@+id/info_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="15dp"
+        android:textColor="@color/light_water"
+        android:fontFamily="@font/neue_machina_ultrabold"
+        android:textSize="26sp"
+        app:layout_constraintTop_toBottomOf="@id/film_name"
+        />
+
+    <TextView
+        android:id="@+id/info_hall"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="15dp"
+        android:textColor="@color/light_water"
+        android:fontFamily="@font/neue_machina_ultrabold"
+        android:textSize="26sp"
+        app:layout_constraintTop_toBottomOf="@id/info_date"
+        />
+
+    <ImageView
+        android:id="@+id/screenImage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="25dp"
+        android:layout_marginEnd="25dp"
+        android:background="@drawable/screen"
+        app:layout_constraintTop_toBottomOf="@id/info_hall"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="25dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Экран"
+        app:layout_constraintTop_toBottomOf="@id/screenImage"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center"
+        android:fontFamily="@font/neue_machina_ultrabold"
+        android:layout_marginTop="-35dp"
+        android:textSize="16sp"/>
+
+    <dev.jahidhasanco.seatbookview.SeatBookView
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="30dp"
+        android:id="@+id/layout_seat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:seat_size="50dp"
+        app:seat_gaping="5dp"
+        app:seat_text_size="8sp"
+        app:available_seat_background="@drawable/seat"
+        app:selected_seats_background="@drawable/seat2"
+        app:booked_seat_background="@drawable/seat1"
+        app:reserved_seat_background="@drawable/seat1"
+        app:available_seats_text_color="@color/black"
+        app:seat_select_limit="1"
+        app:layout_constraintTop_toBottomOf="@id/screenImage"
+        />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/purchaseBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Оплатить"
+        android:fontFamily="@font/neue_machina_ultrabold"
+        android:textSize="26sp"
+        android:padding="10dp"
+        android:textColor="@color/light_water"
+        android:background="@drawable/rounded_button"
+        app:layout_constraintTop_toBottomOf="@id/layout_seat"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center"
+        android:layout_marginTop="45dp"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

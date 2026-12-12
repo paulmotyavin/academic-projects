@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" etag="NV5P0RYfGLR1Os6987HR" version="24.2.0" type="device">
+  <diagram name="Страница — 1" id="JatyPlPcEj0953NOwupC">
+    <mxGraphModel dx="1633" dy="871" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ebQtvzysY1QdzyjtaM81-1" value="Начало" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="80" width="120" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-2" target="ebQtvzysY1QdzyjtaM81-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-2" value="Окно сканирования билета" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="148" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-1" target="ebQtvzysY1QdzyjtaM81-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-6" target="ebQtvzysY1QdzyjtaM81-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-6" target="ebQtvzysY1QdzyjtaM81-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-6" value="База данных подключена" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="355" y="232" width="119" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-8" target="ebQtvzysY1QdzyjtaM81-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-8" value="Сообщить ошибку" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="541" y="257" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-10" target="ebQtvzysY1QdzyjtaM81-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-10" value="Билетёр сканирует QR-код" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="350" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-13" value="Нет" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="468" y="249" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-14" value="Да" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="405" y="310" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-15" target="ebQtvzysY1QdzyjtaM81-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="508" y="478" />
+              <mxPoint x="508" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-15" target="ebQtvzysY1QdzyjtaM81-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-15" value="QR-код отсканирован" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="438" width="119" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-19" value="Нет" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="461" y="455" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-20" target="ebQtvzysY1QdzyjtaM81-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-20" value="Поиск идентификатора" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="547" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-22" value="Да" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="401" y="513" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-23" value="БД" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" vertex="1" parent="1">
+          <mxGeometry x="172" y="531" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.15;entryY=0.575;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-20" target="ebQtvzysY1QdzyjtaM81-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-26" target="ebQtvzysY1QdzyjtaM81-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-26" target="ebQtvzysY1QdzyjtaM81-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-26" value="Идентификаторы совпадают" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="352" y="634" width="125" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-28" target="ebQtvzysY1QdzyjtaM81-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-28" value="Изменение статуса билета на &quot;Использован&quot;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="768" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ebQtvzysY1QdzyjtaM81-30" target="ebQtvzysY1QdzyjtaM81-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-30" value="Открытие диалоговое окна с информацией о сеансе" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="850" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-33" value="Конец" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354.5" y="932" width="120" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-36" value="Нет" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="468" y="656" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ebQtvzysY1QdzyjtaM81-38" value="Да" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="401" y="728" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

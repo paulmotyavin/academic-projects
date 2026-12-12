@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/repertuar_viewer"
+        android:title="Репертуар"
+        android:icon="@drawable/repertuar"/>
+
+    <item
+        android:id="@+id/tickets_viewer"
+        android:title="Билеты"
+        android:icon="@drawable/ticket"/>
+
+    <item
+        android:id="@+id/profile_viewer"
+        android:title="Профиль"
+        android:icon="@drawable/profile_quasar" />
+</menu>

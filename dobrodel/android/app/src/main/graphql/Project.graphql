@@ -1,0 +1,197 @@
+mutation Project($input: ProjectInput!){
+    createProject(projectInput: $input){
+        id
+        title
+        description
+        imageUrl
+    }
+}
+
+mutation UpdateProject($projectId: Int!, $input: ProjectInput!){
+    updateProject(projectId: $projectId, projectInput: $input){
+        id
+        title
+        description
+        imageUrl
+    }
+}
+
+query ProjectReviews($projectId: Int!){
+    projectReviews(projectId: $projectId){
+        id
+        project {
+            id
+            title
+            description
+            imageUrl
+        }
+        user {
+            id
+            surname
+            name
+            avatarUrl
+            birthDate
+        }
+        rating
+        comment
+        isVisible
+        createdAt
+    }
+}
+
+mutation CreateProjectReview($projectReviewInput: ProjectReviewInput!){
+    createProjectReview(reviewInput: $projectReviewInput){
+        id
+        project {
+            id
+            title
+            description
+            imageUrl
+        }
+        user {
+            id
+            surname
+            name
+            avatarUrl
+            birthDate
+        }
+        rating
+        comment
+        isVisible
+        createdAt
+    }
+}
+
+mutation CancelProject($projectId: Int!){
+    cancelProject(projectId: $projectId)
+}
+
+mutation createFavoriteProject($input: UserFavoriteProjectInput!){
+    createFavoriteProject(userFavoriteProjectInput: $input){
+        projectId {
+            id
+        }
+    }
+}
+
+query getFavoriteProject($userId: Int!, $projectId: Int!){
+    favoriteProject(userId: $userId, projectId: $projectId)
+}
+
+mutation deleteFavoriteProject($projectId: Int!, $userId: Int!){
+    deleteFavoriteProject(projectId: $projectId, userId: $userId)
+}
+
+query ProjectsByOrganizer($organizerId: Int!, $limit: Int!, $offset: Int!, $statuses: [String!]) {
+    projectsByOrganizer(organizerId: $organizerId, limit: $limit, offset: $offset, statuses: $statuses) {
+        items {
+            id
+            title
+            imageUrl
+            startDate
+            endDate
+            status
+            categoryId { name }
+        }
+        totalCount
+    }
+}
+
+query VolunteerProjects($limit: Int!, $offset: Int!) {
+    volunteerProjects(limit: $limit, offset: $offset) {
+        id
+        title
+        imageUrl
+        startDate
+        endDate
+        status
+        currentParticipants
+        location { address geom }
+        category { id name }
+        maxParticipants
+        minAge
+        tags { id name }
+    }
+}
+
+query DetailProject($projectId: Int!){
+    project(projectId: $projectId){
+        id
+        title
+        description
+        imageUrl
+        startDate
+        endDate
+        status
+        minAge
+        maxParticipants
+        createdAt
+        location {
+            id
+            address
+            geom
+        }
+        category {
+            id
+            name
+        }
+        organization {
+            id
+            name
+            description
+            contactPhone
+            contactEmail
+            createdAt
+        }
+        organizer {
+            id
+            surname
+            name
+            avatarUrl
+            email
+            phone
+        }
+        tags{
+            id
+            name
+        }
+        registrations {
+            id
+            projectId {
+                id
+                status
+            }
+            code
+            userId {
+                id
+                surname
+                name
+                avatarUrl
+                birthDate
+            }
+            status
+            registrationDate
+        }
+    }
+}
+
+query OrganizerStatistics($organizerId: Int!) {
+    organizerStatistics(organizerId: $organizerId) {
+        totalProjects
+        activeProjects
+        avgParticipants
+        statusDistribution {
+            status
+            count
+            percentage
+        }
+        categoryDistribution {
+            categoryName
+            count
+        }
+        participationTrend {
+            date
+            participants
+        }
+    }
+}

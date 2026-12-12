@@ -1,0 +1,293 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" etag="u2TOhnA6zm955q5zjVwk" version="24.2.0" type="device">
+  <diagram name="Страница — 1" id="i8kkOBL4R-inzSzXGG4z">
+    <mxGraphModel dx="2305" dy="1124" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-1" value="Анонимный пользователь" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="-680" y="-93" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-2" value="Просмотр сеансов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-909" y="-185" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-3" value="Просмотр фильмов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-731" y="-215" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-6" value="" style="endArrow=none;html=1;rounded=0;entryX=0.921;entryY=0.818;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-693" y="-66" as="sourcePoint" />
+            <mxPoint x="-807" y="-123" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-7" value="" style="endArrow=none;html=1;rounded=0;entryX=0.558;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-3">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-664" y="-101" as="sourcePoint" />
+            <mxPoint x="-496" y="-10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-10" value="" style="endArrow=block;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endFill=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-640" y="-70" as="sourcePoint" />
+            <mxPoint x="-472" y="-53" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-11" value="Администратор" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="-585" y="135" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-12" value="Зритель" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="-209" y="128" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-13" value="Билетёр" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="-227" y="-181" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-17" value="" style="endArrow=block;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;endFill=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-551" y="130" as="sourcePoint" />
+            <mxPoint x="-454.42640687119274" y="-24.71572875253787" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-18" value="" style="endArrow=block;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;endFill=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-220" y="124" as="sourcePoint" />
+            <mxPoint x="-369.5735931288068" y="-24.71572875253787" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-19" value="" style="endArrow=none;html=1;rounded=0;endFill=0;startArrow=block;startFill=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-365" y="-78" as="sourcePoint" />
+            <mxPoint x="-249" y="-117" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-20" value="Управление фильмами" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-780" y="107" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-23" value="Изменение фильмов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-905" y="107" width="82" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-24" value="Просмотр фильмов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-858" y="50" width="82" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-35" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-25" target="q6_UMDYqkx0Tc2RUSM8R-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-25" value="Добавление фильмов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-887" y="176" width="82" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-36" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.377;entryY=0.978;entryDx=0;entryDy=0;endArrow=block;endFill=0;entryPerimeter=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-26" target="q6_UMDYqkx0Tc2RUSM8R-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-26" value="Удаление фильмов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-792" y="210" width="82" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-33" value="" style="endArrow=none;html=1;rounded=0;exitX=0.229;exitY=0.061;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;endFill=0;startArrow=block;startFill=0;exitPerimeter=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-20" target="q6_UMDYqkx0Tc2RUSM8R-24">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-758" y="91" as="sourcePoint" />
+            <mxPoint x="-708" y="41" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-34" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.006;entryY=0.394;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=block;endFill=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-23" target="q6_UMDYqkx0Tc2RUSM8R-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-37" value="Управление сеансами" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-817" y="306" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-38" value="Изменение сеансов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-942" y="306" width="82" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-39" value="Просмотр сеансов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-895" y="249" width="82" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-40" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-41" target="q6_UMDYqkx0Tc2RUSM8R-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-41" value="Добавление сеансов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-924" y="375" width="82" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-42" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.377;entryY=0.978;entryDx=0;entryDy=0;endArrow=block;endFill=0;entryPerimeter=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-43" target="q6_UMDYqkx0Tc2RUSM8R-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-43" value="Удаление сеансов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-829" y="409" width="82" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-44" value="" style="endArrow=none;html=1;rounded=0;exitX=0.229;exitY=0.061;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;endFill=0;startArrow=block;startFill=0;exitPerimeter=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-37" target="q6_UMDYqkx0Tc2RUSM8R-39">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-795" y="290" as="sourcePoint" />
+            <mxPoint x="-745" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-45" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.006;entryY=0.394;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=block;endFill=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-38" target="q6_UMDYqkx0Tc2RUSM8R-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-46" value="Просмотр залов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-686" y="321" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-47" value="Управление сотрудниками" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-551" y="324" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-48" value="Изменение сотрудников" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-396" y="342" width="84" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-49" value="Просмотр сотрудников" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-453" y="273" width="89" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-50" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.431;entryY=1.018;entryDx=0;entryDy=0;endArrow=block;endFill=0;entryPerimeter=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-51" target="q6_UMDYqkx0Tc2RUSM8R-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-51" value="Добавление сотрудников" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-551" y="423" width="88" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-52" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.308;exitY=0.01;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;endArrow=block;endFill=0;exitPerimeter=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-53" target="q6_UMDYqkx0Tc2RUSM8R-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-53" value="Удаление сотрудников" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-429.5" y="415" width="91" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-54" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.317;entryY=0.931;entryDx=0;entryDy=0;endFill=0;startArrow=block;startFill=0;entryPerimeter=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-47" target="q6_UMDYqkx0Tc2RUSM8R-49">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-529" y="308" as="sourcePoint" />
+            <mxPoint x="-479" y="258" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-55" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endArrow=block;endFill=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-48" target="q6_UMDYqkx0Tc2RUSM8R-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-56" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-46">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-619" y="311" as="sourcePoint" />
+            <mxPoint x="-586" y="226" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-57" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-47">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-456" y="219" as="sourcePoint" />
+            <mxPoint x="-538" y="227" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-58" value="" style="endArrow=none;html=1;rounded=0;exitX=0.713;exitY=0.046;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-37">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-715" y="297" as="sourcePoint" />
+            <mxPoint x="-618" y="226" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-59" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-20">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-671" y="109" as="sourcePoint" />
+            <mxPoint x="-600" y="164" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-61" value="Просмотр фильмов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-130" y="45" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-62" value="Просмотр сеансов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-82" y="166" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-63" value="Покупка билета" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-221" y="302" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-64" value="&lt;div&gt;Выбор места&amp;nbsp;&lt;/div&gt;&lt;div&gt;в зале&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-375" y="120" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-65" value="Возврат билета" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-338.5" y="222" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-66" value="Просмотр билетов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-66" y="267" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-67" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-64">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-416" y="138" as="sourcePoint" />
+            <mxPoint x="-215" y="161" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-68" value="" style="endArrow=none;html=1;rounded=0;entryX=0.081;entryY=0.781;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-61">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-160" y="134" as="sourcePoint" />
+            <mxPoint x="-146" y="-12" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-69" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-62">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-160" y="170" as="sourcePoint" />
+            <mxPoint x="-80" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-70" value="" style="endArrow=none;html=1;rounded=0;entryX=0.066;entryY=0.297;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-66">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-164" y="201" as="sourcePoint" />
+            <mxPoint x="-119" y="254" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-71" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-65">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-204" y="274" as="sourcePoint" />
+            <mxPoint x="-219" y="212" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-72" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-63">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-186" y="217" as="sourcePoint" />
+            <mxPoint x="-126" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-73" value="Просмотр отсканированных билетов" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-115" y="-261" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-74" value="&lt;div&gt;Сканирование&lt;/div&gt;&lt;div&gt;QR-кода&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-101" y="-168" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-75" value="" style="endArrow=none;html=1;rounded=0;entryX=0.02;entryY=0.633;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-73">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-173" y="-166" as="sourcePoint" />
+            <mxPoint x="-123" y="-33" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-76" value="" style="endArrow=none;html=1;rounded=0;entryX=0.024;entryY=0.665;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-74">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-171" y="-133" as="sourcePoint" />
+            <mxPoint x="-106" y="-79" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-78" value="&lt;div&gt;Просмотр&lt;/div&gt;&lt;div&gt;профиля&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-479" y="-195" width="86" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-79" value="Выход из аккаунта" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-558" y="-139" width="87" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-80" value="Пользователь" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="-429.5" y="-81" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-81" value="Авторизоваться" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-393" y="-154" width="106" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-85" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-79">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-448" y="-81" as="sourcePoint" />
+            <mxPoint x="-524" y="-241" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-86" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-78">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-423" y="-111" as="sourcePoint" />
+            <mxPoint x="-452" y="-282" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-87" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="q6_UMDYqkx0Tc2RUSM8R-81">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-390" y="-100" as="sourcePoint" />
+            <mxPoint x="-430" y="-288" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-88" value="Зарегистрироваться" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-912" y="-78" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="q6_UMDYqkx0Tc2RUSM8R-89" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="q6_UMDYqkx0Tc2RUSM8R-88">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-808" y="25" as="sourcePoint" />
+            <mxPoint x="-691" y="-42" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

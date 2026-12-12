@@ -1,0 +1,35 @@
+# IDE, generated output and restored dependencies
+.idea/
+.vs/
+.gradle/
+.kotlin/
+bin/
+obj/
+build/
+packages/
+protos/
+*.apk
+*.aab
+*.user
+*.iml
+*.log
+
+# Local credentials and signing
+local.properties
+google-services.json
+*.pfx
+*.jks
+*.keystore
+.env
+.env.*
+
+# Original artwork with unconfirmed distribution rights
+/android/app/src/main/res/font/*.ttf
+/android/app/src/main/res/drawable/*.jpg
+/android/app/src/main/res/mipmap-*/*.webp
+/android/app/src/main/assets/splash_screen.json
+/desktop/Kvazar/fonts/*.ttf
+/desktop/Kvazar/imgs/*.svg
+!/desktop/Kvazar/imgs/logo*.svg
+/desktop/Kvazar/imgs/lottie.json
+/desktop/Kvazar/lottie_sharp.ico
