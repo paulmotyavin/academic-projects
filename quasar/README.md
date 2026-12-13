@@ -87,4 +87,4 @@ Push-Location android
 .\gradlew.bat :app:assembleDebug :app:testDebugUnitTest
 ```
 
-Для версии `com.journeyapps:zxing-android-embedded:3.0.2` может понадобиться локальный Maven-репозиторий с оригинальным артефактом. Укажите его через `-PquasarLegacyMaven=C:/путь/к/репозиторию`. При доступных ресурсах и конфигурации Firebase APK ожидается в `android/app/build/outputs/apk/debug/`. Установка на устройство из этой копии пока не подтверждена. [Протокол проверки Android](docs/verification.md#android).
+Для версии `com.journeyapps:zxing-android-embedded:3.0.2` может понадобиться локальный Maven-репозиторий с оригинальным артефактом. Укажите его через `-PquasarLegacyMaven=C:/путь/к/репозиторию`. При доступных ресурсах и конфигурации Firebase APK ожидается в `android/app/build/outputs/apk/debug/`. Сборка Android и установка на устройство пока не подтверждены. [Протокол проверки Android](docs/verification.md#android).
